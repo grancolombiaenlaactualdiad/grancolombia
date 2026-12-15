@@ -50,3 +50,21 @@ Para la IA de imágenes (ChatGPT). Estas 7 capitales de departamento todavía no
   - https://upload.wikimedia.org/wikipedia/commons/0/0c/Bartica_town_2.jpg ([página](https://commons.wikimedia.org/wiki/File:Bartica_town_2.jpg))
 - Pueblo junto a la confluencia de los ríos Esequibo, Mazaruni y Cuyuní, con selva alrededor y casas caribeñas de colores.
 - **Estilo:** Manaos moderna, una ciudad fluvial de torres medianas (15–30 pisos) en la confluencia de los ríos. Con muelles y ferris. **Tiene tranvía, no metro.**
+
+## Fotos base y resultados
+
+Las siete capitales tienen una imagen principal. Las dos vistas adicionales conservan el nombre de su foto base y no sustituyen la imagen principal. Las referencias proceden de [los créditos de originales](originales/CREDITOS.json) de la revisión `3fdc0d0`. Las imágenes del atlas son recreaciones digitales.
+
+| Ciudad | Foto base | Autor según los créditos | Resultado |
+| --- | --- | --- | --- |
+| Sincelejo | [Vista aérea de Sincelejo](https://guialugaresturisticos.com/turismo-colombia/sucre/sincelejo/) | No indicado | [sincelejo.jpg](generadas/sincelejo.jpg) |
+| Montería | [Vista aérea de Montería (río Sinú)](https://trola.net/images/co/lo/colombia_monteria.webp) | No indicado | [monteria.jpg](generadas/monteria.jpg) |
+| Soacha | [Panorámica de Soacha desde un mirador](https://rtvc-informativo.s3.amazonaws.com/assets/public/migrados/bogota-panoramica-soacha.jpg) | No indicado | [soacha.jpg](generadas/soacha.jpg) |
+| Arauca | [Arauca..Tierra Soñada por el Sol (miniatura del video)](https://www.youtube.com/watch?v=S2CwBHVgAD8) | Alfonso Giraldo Calderón | [arauca.jpg](generadas/arauca.jpg) |
+| Esmeraldas | [Esmeraldas de noche desde el aire](https://i.pinimg.com/originals/3b/8b/d5/3b8bd5bfa448982c3adc6a49faffb7a6.jpg) | Desconocido | [esmeraldas.jpg](generadas/esmeraldas.jpg) |
+| Machala | [Vista aérea de Machala](https://www.atptour.com/en/tournaments/machala/9169/overview) | No indicado | [machala.jpg](generadas/machala.jpg) |
+| Bartica | [Bartica desde el aire (DPI Guyana)](https://dpi.gov.gy/wp-content/uploads/2019/12/IMG-20191228.jpg) | Department of Public Information | [bartica.jpg](generadas/bartica.jpg) |
+| Esmeraldas (vista nocturna adicional) | [File:Esmeraldas City.JPG](https://commons.wikimedia.org/wiki/File:Esmeraldas_City.JPG) | KelvinLemos | [esmeraldas-cc.jpg](generadas/esmeraldas-cc.jpg) |
+| Magangué (segunda vista aérea) | [Magangué desde el aire](https://www.eluniversal.com.co/multimedia/galerias-de-fotos/2016/05/11/la-belleza-de-los-pueblos-de-bolivar-en-imagenes/) | Jairo A. Cárdenas A. | [magangue-aerea-2.jpg](generadas/magangue-aerea-2.jpg) |
+
+La vista nocturna adicional de Esmeraldas es una adaptación de la foto de KelvinLemos y se distribuye bajo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Se añadieron torres e iluminación urbana.
