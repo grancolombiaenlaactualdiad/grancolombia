@@ -1071,5 +1071,15 @@
     "poblacion_atlas": 416160,
     "foto": null,
     "foto_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Puerto_Cabello.jpg"
+  },
+  {
+    "id": "covenas",
+    "departamento": "sucre",
+    "ciudad": "Coveñas",
+    "tipo": "ciudad",
+    "busqueda": "Coveñas",
+    "estilo": "Playa muy ancha en el golfo de Morrosquillo, torres altas y un conjunto inspirado en Marina Bay Sands",
+    "poblacion_atlas": 137804,
+    "foto": null
   }
 ]

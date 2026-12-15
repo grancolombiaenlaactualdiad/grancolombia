@@ -108,6 +108,16 @@ h3{font-family:var(--f-display);font-weight:600;font-size:1.2rem;margin:24px 0 1
   box-shadow:0 12px 30px -8px rgba(0,0,0,.5);
 }
 #tooltip b{font-family:var(--f-display);font-size:1rem;color:#fff}
+#tooltip.con-foto{max-width:290px}
+#tooltip .tip-foto{display:block;width:264px;max-width:100%;height:auto;margin-top:8px;border-radius:5px}
+.mapa-muni .muni.con-foto path{stroke:var(--oro);stroke-width:1.6}
+/* ---------- fotos de ciudades (debajo de los mapas) ---------- */
+.fotos-dep{margin-top:28px;display:grid;gap:26px}
+.foto-ciudad{margin:0}
+.foto-ciudad img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 34px -18px rgba(0,0,0,.45)}
+.foto-ciudad figcaption{margin-top:9px;font-size:.92rem;line-height:1.5;color:var(--tinta-2)}
+.foto-ciudad figcaption b{font-family:var(--f-display);font-size:1.08rem;color:var(--tinta,#13202f)}
+.foto-ciudad .credito{display:block;font-size:.74rem;opacity:.75;margin-top:2px}
 .leyenda{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-size:.82rem}
 .leyenda span{display:inline-flex;align-items:center;gap:7px;color:var(--tinta-2)}
 .leyenda i{width:14px;height:14px;border-radius:4px;display:inline-block;border:1px solid rgba(0,0,0,.12)}
