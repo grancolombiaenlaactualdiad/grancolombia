@@ -251,7 +251,7 @@ Realismo (lo más importante):
 Qué añadir:
 - Más edificios altos y modernos, más densidad, avenidas más anchas, alguna autopista o viaducto, metro elevado o en superficie donde tenga sentido, y un estadio moderno si cabe en la vista.
 - Escala: megaciudad: muchos rascacielos de 200–400 m y uno o dos supertall, distrito financiero muy denso.
-- Estilo de referencia: ciudad china mediana como Nanning: torres residenciales modernas, avenidas anchas y arboladas.
+- Estilo de referencia: Gran metrópoli de la sabana con torres mucho más altas y variadas, inspiradas en Shenzhen y Nanning. Combinar fachadas de vidrio azul verdoso, piedra clara y detalles de bronce, una torre de silueta curva, avenidas arboladas y metro. Conservar el centro histórico y la catedral.
 - Alta resolución, sin texto, sin marcas de agua.
 ```
 
@@ -1910,9 +1910,8 @@ Realismo (lo más importante):
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Santiago de Tolú.
 
 Qué añadir:
-- Más edificios altos y modernos, más densidad, avenidas más anchas, alguna autopista o viaducto, metro elevado o en superficie donde tenga sentido, y un estadio moderno si cabe en la vista.
-- Escala: ciudad media: torres modernas de 20–40 pisos, proporcionadas al tamaño de la ciudad.
-- Estilo de referencia: Cancún: torres frente al golfo de Morrosquillo.
+- Mantener el encuadre desde la orilla y la franja de arena despejada, sin viaductos ni metro.
+- Estilo de referencia: Vista desde la playa de Palo Blanco con el golfo de Morrosquillo a la derecha. Frente al mar, casas y hoteles antiguos de uno a tres pisos, balcones de madera, aleros y palmeras. Los edificios modernos y altos van solo al fondo, varias calles tierra adentro.
 - Alta resolución, sin texto, sin marcas de agua.
 ```
 

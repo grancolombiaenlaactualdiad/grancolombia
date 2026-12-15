@@ -1,24 +1,26 @@
-# Ciudades sin foto todavía
+# Disponibilidad de fotos originales
 
-Wikimedia Commons no tiene, para estas ciudades, una foto panorámica o de dron que sirva. Opciones: buscar en otras fuentes o tomar una captura en Google Earth (vista 3D) y guardarla como `originales/<id>.jpg`.
+Las 18 ciudades de la última lista ya tienen foto base en `originales/`. Las siete capitales de la ronda anterior también cuentan con una referencia. Las fotografías incluyen panorámicas y vistas a nivel de calle o de playa.
 
-> **Actualización 15/12/2026:** las 7 capitales que faltaban (Sincelejo, Soacha, Esmeraldas, Montería, Bartica, Arauca y Machala) ya tienen foto base en `originales/<id>.jpg`. Ver `originales/CREDITOS.json`.
+Consulta [los créditos](originales/CREDITOS.json) para identificar el autor, la fuente y la licencia de cada foto. Las versiones del atlas se guardan por separado en `generadas/` con el mismo nombre.
 
-- Mompox (`mompox`, ciudad)
-- Ocaña (`ocana`, ciudad)
-- David (`david`, ciudad)
-- Santiago de Veraguas (`santiago-de-veraguas`, ciudad)
-- Santiago de Tolú (`santiago-de-tolu`, ciudad)
-- San Carlos (`san-carlos`, ciudad)
-- Guanare (`guanare`, ciudad)
-- Acarigua-Araure (`acarigua-araure`, ciudad)
-- El Tigre (`el-tigre`, ciudad)
-- Calabozo (`calabozo`, ciudad)
-- Ibarra (`ibarra`, ciudad)
-- Portoviejo (`portoviejo`, ciudad)
-- San Fernando de Apure (`san-fernando-de-apure`, ciudad)
-- Guasdualito (`guasdualito`, ciudad)
-- Barinas (`barinas`, ciudad)
-- Lethem (`lethem`, ciudad)
-- Bluefields (`bluefields`, ciudad)
-- Puerto Limón (`puerto-limon`, ciudad)
+## Fotos incorporadas
+
+- [Mompox](originales/mompox.jpg)
+- [Ocaña](originales/ocana.jpg)
+- [David](originales/david.jpg)
+- [Santiago de Veraguas](originales/santiago-de-veraguas.jpg)
+- [Santiago de Tolú](originales/santiago-de-tolu.jpg)
+- [San Carlos](originales/san-carlos.jpg)
+- [Guanare](originales/guanare.jpg)
+- [Acarigua-Araure](originales/acarigua-araure.jpg)
+- [El Tigre](originales/el-tigre.jpg)
+- [Calabozo](originales/calabozo.jpg)
+- [Ibarra](originales/ibarra.jpg)
+- [Portoviejo](originales/portoviejo.jpg)
+- [San Fernando de Apure](originales/san-fernando-de-apure.jpg)
+- [Guasdualito](originales/guasdualito.jpg)
+- [Barinas](originales/barinas.jpg)
+- [Lethem](originales/lethem.jpg)
+- [Bluefields](originales/bluefields.jpg)
+- [Puerto Limón](originales/puerto-limon.jpg)
