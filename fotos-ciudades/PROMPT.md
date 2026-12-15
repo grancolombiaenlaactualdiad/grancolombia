@@ -18,7 +18,7 @@ La autora quiere que cada imagen parezca una **foto real tomada hoy**, no una il
 - **Arquitectura que existe hoy**: torres como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago o Nueva York. Algunas formas curvas o irregulares, pero la mayoría rectas y creíbles.
 - **Prohibido**: neón, brillos y contornos iluminados, cúpulas de vidrio, puentes flotantes, vegetación sobre todos los edificios, torres de ciencia ficción, saturación exagerada, aspecto de render o videojuego, convertir el día en atardecer.
 - **Edificios reales se quedan**: conserva los edificios que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos.
-- **Una torre emblemática**: una sola torre más alta que todas, de diseño original (no copia de una torre famosa), en el centro financiero.
+- **Una torre emblemática, sin exagerar**: de diseño original (no copia de una torre famosa), en el centro financiero, apenas un poco más alta que las demás. Las otras torres del centro también son altas: skyline parejo y denso, como Shenzhen o Manhattan.
 - **Densidad creíble**: las torres nuevas se concentran en el centro financiero y las avenidas principales, y bajan de altura hacia las afueras y los cerros.
 - **Lugares reales**: cerros, ríos, costa, calles principales, centro histórico, iglesias y plazas siguen en su sitio. Quien conozca la ciudad tiene que reconocerla.
 - **Qué se añade**: más edificios altos y modernos, avenidas más anchas, viaductos, metro, un estadio moderno si cabe en la vista. Entre más grande la ciudad, más y más altas las torres (cada prompt trae la escala).
@@ -30,16 +30,26 @@ Si el resultado sale muy de fantasía, pide en el mismo chat: *"Hazla mucho más
 
 La versión aprobada de Bogotá (cielo nublado igual al original, cerros y barrios reales, densidad de torres de vidrio y una torre emblemática) es el estilo para todas las demás.
 
+## Hacerlas todas de una (modo agente)
+
+Si usas el modo agente de ChatGPT (o cualquier IA que pueda abrir enlaces y trabajar sola), pega esto en un chat nuevo:
+
+```
+Lee las instrucciones de https://github.com/grancolombiaenlaactualdiad/grancolombia/blob/claude/project-thread-ipx0gs/fotos-ciudades/PROMPT.md y los prompts de https://github.com/grancolombiaenlaactualdiad/grancolombia/blob/claude/project-thread-ipx0gs/fotos-ciudades/PROMPTS-POR-CIUDAD.md.
+Para cada ciudad que tenga foto, descarga la foto de https://raw.githubusercontent.com/grancolombiaenlaactualdiad/grancolombia/claude/project-thread-ipx0gs/fotos-ciudades/originales/<id>.jpg, edítala con su prompt (estilo realista como la de Bogotá aprobada) y entrégamela con el nombre <id>.jpg.
+Hazlas todas, una tras otra, sin preguntarme nada. Al final dame todas juntas en un .zip.
+```
+
 ## Cómo seguir con las demás ciudades en el mismo chat
 
 Sube la foto `originales/<id>.jpg` y escribe:
 
-*"Perfecto, así me gusta. Ahora haz lo mismo con esta foto de <CIUDAD>, con el mismo estilo realista que la de Bogotá: misma luz y colores de la foto, conserva sus edificios reales y agrega torres nuevas alrededor, una torre emblemática original, sin neón ni fantasía."* y pega debajo el prompt de esa ciudad de `PROMPTS-POR-CIUDAD.md`.
+*"Perfecto, así me gusta. Ahora haz lo mismo con esta foto de <CIUDAD>, con el mismo estilo realista que la de Bogotá: misma luz y colores de la foto, conserva sus edificios reales y agrega torres nuevas alrededor, una torre emblemática original que no sobresalga demasiado (las demás también altas), sin neón ni fantasía."* y pega debajo el prompt de esa ciudad de `PROMPTS-POR-CIUDAD.md`.
 
 ## Casos especiales que pidió la autora
 
 - **Bogotá**: como Nueva York (Manhattan).
-- **Magangué**: "las Las Vegas de la nueva Colombia". La vía principal tiene que verse como el Strip de Las Vegas, con casinos y hoteles gigantes iluminados; también vale el estilo de Macao (Cotai). Aquí sí van letreros y fachadas de casino, pero como se ven de verdad en el Strip real, no de fantasía.
+- **Magangué**: "la Las Vegas de la nueva Colombia". Su avenida principal de unos 5 km (de la entrada por la carretera 78 hasta el río Magdalena) es un bulevar muy ancho: 8 carriles por sentido para carros y, en el centro, tranvía con un carril por sentido sobre césped. A los lados, hoteles-casino gigantes como el Strip de Las Vegas o Macao (Cotai). Aquí sí van letreros y fachadas de casino, pero como se ven de verdad en el Strip real, no de fantasía.
 - **Puerto España** (Trinidad y Tobago): como Ciudad de Kuwait, con muchos edificios bonitos y modernos.
 - **Cartagena**: edificios más bonitos y actuales, con más vidrio y figuras irregulares; la ciudad amurallada intacta.
 - **Caracas**: muchísimos edificios, muy densa, pero con buenas avenidas, metro y estadios.
