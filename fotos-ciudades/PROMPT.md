@@ -10,19 +10,24 @@ Para cada ciudad de `ciudades.json`:
 2. Edítala con el prompt de esa ciudad en `PROMPTS-POR-CIUDAD.md`.
 3. Guarda el resultado en `generadas/<id>.jpg` (mismo id, JPG, mínimo 1920 px de ancho, horizontal).
 
-## Idea general (aplica a todas)
+## Lo más importante: que parezca REAL
 
-- **Es la misma ciudad, pero en el futuro.** Mantén el encuadre, el ángulo, el relieve, los cerros, los ríos, la costa y el mar de la foto. Quien conozca la ciudad tiene que reconocerla.
-- **Implanta una ciudad moderna encima**: rascacielos y torres de vidrio, formas irregulares, curvas y retorcidas, coronas iluminadas, jardines verticales. La guía visual son las ciudades chinas nuevas (Shenzhen, Shanghái Pudong, Chongqing, Cantón) y las del Golfo (Dubái, Doha, Kuwait).
-- **Infraestructura**: calles y avenidas mucho más anchas, autopistas elevadas, metro o tren elevado, puentes icónicos, estadios modernos, parques lineales.
-- **Escala según tamaño**: entre más grande la ciudad, más altos, más numerosos y más espléndidos los edificios. Cada prompt trae la escala.
-- **Conserva el patrimonio**: centros coloniales, murallas, catedrales e iglesias famosas se quedan; lo moderno crece alrededor.
-- **Fotorrealista**, luz natural o atardecer dorado, sin texto ni marcas de agua.
+La autora quiere que cada imagen parezca una **foto real tomada hoy**, no una ilustración futurista. Quien la vea tiene que creer que la ciudad es así.
+
+- **Misma foto**: mismo encuadre, ángulo, lente, hora del día, luz, clima, nubes y colores. Si la original es de día con nubes, el resultado también.
+- **Arquitectura que existe hoy**: torres como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago o Nueva York. Algunas formas curvas o irregulares, pero la mayoría rectas y creíbles.
+- **Prohibido**: neón, brillos y contornos iluminados, cúpulas de vidrio, puentes flotantes, vegetación sobre todos los edificios, torres de ciencia ficción, saturación exagerada, aspecto de render o videojuego, convertir el día en atardecer.
+- **Densidad creíble**: la ciudad real sigue ahí; las torres se concentran en el centro financiero y las avenidas principales, y bajan de altura hacia las afueras y los cerros.
+- **Lugares reales**: cerros, ríos, costa, calles principales, centro histórico, iglesias y plazas siguen en su sitio. Quien conozca la ciudad tiene que reconocerla.
+- **Qué se añade**: más edificios altos y modernos, avenidas más anchas, viaductos, metro, un estadio moderno si cabe en la vista. Entre más grande la ciudad, más y más altas las torres (cada prompt trae la escala).
+- Sin texto ni marcas de agua.
+
+Si el resultado sale muy de fantasía, pide en el mismo chat: *"Hazla mucho más realista: que parezca una foto real de hoy, con la misma luz y colores de la original, sin neón ni brillos, con edificios que existan en ciudades reales."*
 
 ## Casos especiales que pidió la autora
 
 - **Bogotá**: como Nueva York (Manhattan).
-- **Magangué**: "las Las Vegas de la nueva Colombia". La vía principal tiene que verse como el Strip de Las Vegas, con casinos y hoteles gigantes iluminados; también vale el estilo de Macao (Cotai).
+- **Magangué**: "las Las Vegas de la nueva Colombia". La vía principal tiene que verse como el Strip de Las Vegas, con casinos y hoteles gigantes iluminados; también vale el estilo de Macao (Cotai). Aquí sí van letreros y fachadas de casino, pero como se ven de verdad en el Strip real, no de fantasía.
 - **Puerto España** (Trinidad y Tobago): como Ciudad de Kuwait, con muchos edificios bonitos y modernos.
 - **Cartagena**: edificios más bonitos y actuales, con más vidrio y figuras irregulares; la ciudad amurallada intacta.
 - **Caracas**: muchísimos edificios, muy densa, pero con buenas avenidas, metro y estadios.
