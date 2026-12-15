@@ -2,13 +2,8 @@
 
 Wikimedia Commons no tiene, para estas ciudades, una foto panorámica o de dron que sirva. Opciones: buscar en otras fuentes o tomar una captura en Google Earth (vista 3D) y guardarla como `originales/<id>.jpg`.
 
-- Sincelejo (`sincelejo`, capital)
-- Soacha (`soacha`, capital)
-- Esmeraldas (`esmeraldas`, capital)
-- Montería (`monteria`, capital)
-- Bartica (`bartica`, capital)
-- Arauca (`arauca`, capital)
-- Machala (`machala`, capital)
+> **Actualización 15/12/2026:** las 7 capitales que faltaban (Sincelejo, Soacha, Esmeraldas, Montería, Bartica, Arauca y Machala) ya tienen foto base en `originales/<id>.jpg`. Ver `originales/CREDITOS.json`.
+
 - Mompox (`mompox`, ciudad)
 - Ocaña (`ocana`, ciudad)
 - David (`david`, ciudad)

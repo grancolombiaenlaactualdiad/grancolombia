@@ -490,5 +490,59 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Puerto_Cabello.jpg",
   "licencia": "CC BY-SA 3.0",
   "autor": "Josequevedo26"
+ },
+ "sincelejo": {
+  "titulo": "Vista aérea de Sincelejo",
+  "pagina": "https://guialugaresturisticos.com/turismo-colombia/sucre/sincelejo/",
+  "licencia": "© Guía Lugares Turísticos (uso referencial)",
+  "autor": "No indicado"
+ },
+ "soacha": {
+  "titulo": "Panorámica de Soacha desde un mirador",
+  "pagina": "https://rtvc-informativo.s3.amazonaws.com/assets/public/migrados/bogota-panoramica-soacha.jpg",
+  "licencia": "© RTVC Noticias (uso referencial)",
+  "autor": "No indicado"
+ },
+ "machala": {
+  "titulo": "Vista aérea de Machala",
+  "pagina": "https://www.atptour.com/en/tournaments/machala/9169/overview",
+  "licencia": "© ATP Tour (uso referencial)",
+  "autor": "No indicado"
+ },
+ "esmeraldas": {
+  "titulo": "Esmeraldas de noche desde el aire",
+  "pagina": "https://i.pinimg.com/originals/3b/8b/d5/3b8bd5bfa448982c3adc6a49faffb7a6.jpg",
+  "licencia": "© autor desconocido (uso referencial)",
+  "autor": "Desconocido"
+ },
+ "esmeraldas-cc": {
+  "titulo": "File:Esmeraldas City.JPG",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Esmeraldas_City.JPG",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "KelvinLemos"
+ },
+ "monteria": {
+  "titulo": "Vista aérea de Montería (río Sinú)",
+  "pagina": "https://trola.net/images/co/lo/colombia_monteria.webp",
+  "licencia": "© Trola (uso referencial)",
+  "autor": "No indicado"
+ },
+ "arauca": {
+  "titulo": "Arauca..Tierra Soñada por el Sol (miniatura del video)",
+  "pagina": "https://www.youtube.com/watch?v=S2CwBHVgAD8",
+  "licencia": "© Arauca Vibrador (uso referencial)",
+  "autor": "Alfonso Giraldo Calderón"
+ },
+ "bartica": {
+  "titulo": "Bartica desde el aire (DPI Guyana)",
+  "pagina": "https://dpi.gov.gy/wp-content/uploads/2019/12/IMG-20191228.jpg",
+  "licencia": "© Gobierno de Guyana / DPI (uso referencial)",
+  "autor": "Department of Public Information"
+ },
+ "magangue-aerea-2": {
+  "titulo": "Magangué desde el aire",
+  "pagina": "https://www.eluniversal.com.co/multimedia/galerias-de-fotos/2016/05/11/la-belleza-de-los-pueblos-de-bolivar-en-imagenes/",
+  "licencia": "© El Universal (uso referencial)",
+  "autor": "Jairo A. Cárdenas A."
  }
 }

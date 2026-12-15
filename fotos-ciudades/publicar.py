@@ -9,6 +9,13 @@ if not any(x['id']=='covenas' for x in c):
     c.append({'id':'covenas','departamento':'sucre','ciudad':'Coveñas','tipo':'ciudad','busqueda':'Coveñas','estilo':'Playa muy ancha en el golfo de Morrosquillo, torres altas y un conjunto inspirado en Marina Bay Sands','poblacion_atlas':137804,'foto':None})
     json.dump(c,open('fotos-ciudades/ciudades.json','w'),ensure_ascii=False,indent=2);open('fotos-ciudades/ciudades.json','a').write('\n')
 cred=json.load(open('fotos-ciudades/originales/CREDITOS.json'))
+# vistas adicionales: id -> (ciudad base, ¿es la principal del mapa?)
+EXTRAS={'magangue-aerea-2':('magangue',True),'esmeraldas-cc':('esmeraldas',False)}
+base={x['id']:x for x in c}
+for eid,(bid,princ) in EXTRAS.items():
+    if eid in base: continue
+    e=dict(base[bid]); e['id']=eid; e['_extra']=bid; e['_princ']=princ; c.append(e)
+    if princ: base[bid]['_sec']=True
 by={}
 for x in c:
     src=f"fotos-ciudades/generadas/{x['id']}.jpg"
@@ -30,20 +37,25 @@ for x in c:
         if x['id']=='san-jose-de-cucuta': hit=[k for k in keys if k=='Cúcuta' or n(k).startswith('cucuta ')]
         if x['id']=='san-juan-de-pasto': hit=[k for k in keys if k=='Pasto']
         hit=hit[:1]
+    if x.get('_sec') or (x.get('_extra') and not x.get('_princ')): hit=[]
     by.setdefault(x['departamento'],[]).append((x,hit,W,H))
 miss=[]
 for slug,L in by.items():
-    L.sort(key=lambda t:-t[0]['poblacion_atlas'])
+    L.sort(key=lambda t:(-t[0]['poblacion_atlas'],0 if t[0].get('_princ') else 1 if t[0].get('_sec') or not t[0].get('_extra') else 2))
     figs=[]
     for x,hit,W,H in L:
         nm=x['ciudad'].split('/')[0].strip()
         cr=cred.get(x['id']) if x['id'] not in ('pedernales','covenas') else None
-        credit=(f" Generada con IA a partir de una foto de {html.escape(cr['autor'])} (<a href=\"{cr['pagina']}\" rel=\"nofollow\">Wikimedia Commons</a>, {html.escape(cr['licencia'])}).") if cr else " Imagen generada con IA."
+        if cr:
+            fuente='Wikimedia Commons' if 'wikimedia' in cr['pagina'] else re.sub(r'^www\.','',cr['pagina'].split('/')[2])
+            autor=cr['autor'] if cr.get('autor') and cr['autor'] not in ('No indicado','Desconocido') else 'autor no indicado'
+            credit=f" Generada con IA a partir de una foto de {html.escape(autor)} (<a href=\"{cr['pagina']}\" rel=\"nofollow\">{html.escape(fuente)}</a>, {html.escape(cr['licencia'])})."
+        else: credit=" Imagen generada con IA."
         figs.append(
           f'<figure class="foto-ciudad" data-munis="{html.escape(json.dumps(hit,ensure_ascii=False))}" data-mini="../assets/img/ciudades/{x["id"]}-m.jpg">'
           f'<img src="../assets/img/ciudades/{x["id"]}.jpg" width="{W}" height="{H}" loading="lazy" alt="{html.escape(nm)} en la Gran Colombia: recreación de cómo se vería hoy">'
           f'<figcaption><b>{html.escape(nm)}</b> · {"capital" if x["tipo"]=="capital" else "ciudad"} · {format(x["poblacion_atlas"],",").replace(",",".")} habitantes en el atlas. Así se vería hoy si la Gran Colombia existiera.<span class="credito">{credit}</span></figcaption></figure>')
-        if not hit and os.path.exists(f"assets/js/muni/{slug}.js"): miss.append(x['id'])
+        if not hit and not x.get('_extra') and not x.get('_sec') and os.path.exists(f"assets/js/muni/{slug}.js"): miss.append(x['id'])
     block='<!-- fotos-ciudades -->\n  <div class="fotos-dep">\n    <p class="rotulo">Sus ciudades hoy</p>\n    '+'\n    '.join(figs)+'\n  </div>\n  <!-- /fotos-ciudades -->'
     p=f'departamentos/{slug}.html'; t=open(p,encoding='utf8').read()
     t=re.sub(r'\n?\s*<!-- fotos-ciudades -->.*?<!-- /fotos-ciudades -->','',t,flags=re.S)
