@@ -279,3 +279,13 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(221,212,187,.18);paddin
   .mapas-dep .col-ubicacion{position:static;max-width:340px;margin:0 auto}
   .mapas-dep .col-municipal{order:-1}   /* en móvil el mapa municipal va primero */
 }
+
+/* ---------- estadios (página de fútbol) ---------- */
+.estadio{margin-top:34px}
+.estadio h3{margin:0 0 2px}
+.estadio-fotos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.estadio-fotos figure{margin:0}
+.estadio-fotos .est-aerea{grid-column:1/-1}
+.estadio-fotos img{display:block;width:100%;height:auto;border-radius:8px}
+.estadio-fotos figcaption{font-size:.78rem;color:var(--tinta-2);margin-top:4px}
+@media(max-width:640px){.estadio-fotos{grid-template-columns:1fr}}
