@@ -9,7 +9,6 @@ Wikimedia Commons no tiene, para estas ciudades, una foto panorámica o de dron 
 - Bartica (`bartica`, capital)
 - Arauca (`arauca`, capital)
 - Machala (`machala`, capital)
-- Magangué (`magangue`, ciudad)
 - Mompox (`mompox`, ciudad)
 - Ocaña (`ocana`, ciudad)
 - David (`david`, ciudad)

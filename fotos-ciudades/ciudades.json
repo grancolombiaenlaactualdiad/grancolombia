@@ -507,7 +507,7 @@
     "busqueda": "Magangué",
     "estilo": "LAS VEGAS DE LA NUEVA COLOMBIA: la vía principal convertida en el Strip de Las Vegas, casinos y hoteles gigantes iluminados, estilo Macao (Cotai)",
     "poblacion_atlas": 1783195,
-    "foto": null
+    "foto": "originales/magangue.jpg"
   },
   {
     "id": "mompox",
@@ -1047,6 +1047,29 @@
     "busqueda": "Loja Ecuador",
     "estilo": "ciudad andina moderna y verde",
     "poblacion_atlas": 950040,
-    "foto": "originales/loja.jpg"
+    "foto": "originales/loja.jpg",
+    "foto_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Vista_a_la_ciudad_de_Loja_desde_UTPL_-_panoramio.jpg"
+  },
+  {
+    "id": "pedernales",
+    "departamento": "santo-domingo-de-los-tsachilas",
+    "ciudad": "Pedernales",
+    "tipo": "ciudad",
+    "busqueda": "Pedernales Manabí",
+    "estilo": "Puerto espacial ecuatorial más grande que Cabo Cañaveral; la ciudad pequeña al fondo",
+    "poblacion_atlas": 164947,
+    "foto": null,
+    "foto_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Pedernales_%28Ecuador%29.jpg"
+  },
+  {
+    "id": "puerto-cabello",
+    "departamento": "carabobo",
+    "ciudad": "Puerto Cabello",
+    "tipo": "ciudad",
+    "busqueda": "Puerto Cabello",
+    "estilo": "El puerto más grande de la Gran Colombia: contenedores, vehículos y granel, extendido hacia Aragua; muchos edificios altos",
+    "poblacion_atlas": 416160,
+    "foto": null,
+    "foto_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Puerto_Cabello.jpg"
   }
 ]

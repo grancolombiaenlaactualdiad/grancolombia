@@ -342,10 +342,10 @@
   "autor": "Eduardo Navas"
  },
  "loja": {
-  "titulo": "File:Loja (Granada).jpg",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Loja_(Granada).jpg",
+  "titulo": "File:Vista a la ciudad de Loja desde UTPL - panoramio.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Vista_a_la_ciudad_de_Loja_desde_UTPL_-_panoramio.jpg",
   "licencia": "CC BY-SA 3.0",
-  "autor": "Menesteo"
+  "autor": "Angel Vázquez"
  },
  "manta": {
   "titulo": "File:2022-10-04b Wikivoyage banner image of Manta, Ecuador.jpg",
@@ -472,5 +472,23 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Chama_Bridge_next_to_the_city_of_El_Vig%C3%ADa._Image_from_the_Hills_of_Buenos_Aires,_Romulo_Gallegos_parish.jpg",
   "licencia": "CC BY-SA 4.0",
   "autor": "RobinsonLL"
+ },
+ "magangue": {
+  "titulo": "File:Panorámica diurna de Magangué.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_diurna_de_Magangu%C3%A9.jpg",
+  "licencia": "CC BY 4.0",
+  "autor": "Caracol Radio"
+ },
+ "pedernales": {
+  "titulo": "File:Pedernales (Ecuador).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pedernales_(Ecuador).jpg",
+  "licencia": "CC BY-SA 3.0",
+  "autor": "Kirk39"
+ },
+ "puerto-cabello": {
+  "titulo": "File:Puerto Cabello.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Puerto_Cabello.jpg",
+  "licencia": "CC BY-SA 3.0",
+  "autor": "Josequevedo26"
  }
 }
