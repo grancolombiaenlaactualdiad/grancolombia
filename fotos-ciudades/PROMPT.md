@@ -17,12 +17,24 @@ La autora quiere que cada imagen parezca una **foto real tomada hoy**, no una il
 - **Misma foto**: mismo encuadre, ángulo, lente, hora del día, luz, clima, nubes y colores. Si la original es de día con nubes, el resultado también.
 - **Arquitectura que existe hoy**: torres como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago o Nueva York. Algunas formas curvas o irregulares, pero la mayoría rectas y creíbles.
 - **Prohibido**: neón, brillos y contornos iluminados, cúpulas de vidrio, puentes flotantes, vegetación sobre todos los edificios, torres de ciencia ficción, saturación exagerada, aspecto de render o videojuego, convertir el día en atardecer.
-- **Densidad creíble**: la ciudad real sigue ahí; las torres se concentran en el centro financiero y las avenidas principales, y bajan de altura hacia las afueras y los cerros.
+- **Edificios reales se quedan**: conserva los edificios que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos.
+- **Una torre emblemática**: una sola torre más alta que todas, de diseño original (no copia de una torre famosa), en el centro financiero.
+- **Densidad creíble**: las torres nuevas se concentran en el centro financiero y las avenidas principales, y bajan de altura hacia las afueras y los cerros.
 - **Lugares reales**: cerros, ríos, costa, calles principales, centro histórico, iglesias y plazas siguen en su sitio. Quien conozca la ciudad tiene que reconocerla.
 - **Qué se añade**: más edificios altos y modernos, avenidas más anchas, viaductos, metro, un estadio moderno si cabe en la vista. Entre más grande la ciudad, más y más altas las torres (cada prompt trae la escala).
 - Sin texto ni marcas de agua.
 
 Si el resultado sale muy de fantasía, pide en el mismo chat: *"Hazla mucho más realista: que parezca una foto real de hoy, con la misma luz y colores de la original, sin neón ni brillos, con edificios que existan en ciudades reales."*
+
+## Imagen de referencia
+
+La versión aprobada de Bogotá (cielo nublado igual al original, cerros y barrios reales, densidad de torres de vidrio y una torre emblemática) es el estilo para todas las demás.
+
+## Cómo seguir con las demás ciudades en el mismo chat
+
+Sube la foto `originales/<id>.jpg` y escribe:
+
+*"Perfecto, así me gusta. Ahora haz lo mismo con esta foto de <CIUDAD>, con el mismo estilo realista que la de Bogotá: misma luz y colores de la foto, conserva sus edificios reales y agrega torres nuevas alrededor, una torre emblemática original, sin neón ni fantasía."* y pega debajo el prompt de esa ciudad de `PROMPTS-POR-CIUDAD.md`.
 
 ## Casos especiales que pidió la autora
 

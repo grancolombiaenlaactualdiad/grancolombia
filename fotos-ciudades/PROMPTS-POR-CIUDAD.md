@@ -14,7 +14,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Bogotá.
 
 Qué añadir:
@@ -36,7 +37,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Caracas.
 
 Qué añadir:
@@ -58,7 +60,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Quito.
 
 Qué añadir:
@@ -80,7 +83,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Ciudad de Panamá.
 
 Qué añadir:
@@ -102,7 +106,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Medellín.
 
 Qué añadir:
@@ -124,7 +129,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Cali.
 
 Qué añadir:
@@ -146,7 +152,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Barranquilla.
 
 Qué añadir:
@@ -168,7 +175,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Guayaquil.
 
 Qué añadir:
@@ -190,7 +198,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Cartagena de Indias.
 
 Qué añadir:
@@ -212,7 +221,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Maracaibo.
 
 Qué añadir:
@@ -234,7 +244,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Sincelejo.
 
 Qué añadir:
@@ -256,7 +267,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Valencia.
 
 Qué añadir:
@@ -278,7 +290,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Ciudad Guayana.
 
 Qué añadir:
@@ -300,7 +313,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Barquisimeto.
 
 Qué añadir:
@@ -322,7 +336,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Barcelona.
 
 Qué añadir:
@@ -344,7 +359,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Soacha.
 
 Qué añadir:
@@ -366,7 +382,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Maracay.
 
 Qué añadir:
@@ -388,7 +405,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Esmeraldas.
 
 Qué añadir:
@@ -410,7 +428,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Santa Marta.
 
 Qué añadir:
@@ -432,7 +451,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Leticia.
 
 Qué añadir:
@@ -454,7 +474,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Bucaramanga.
 
 Qué añadir:
@@ -476,7 +497,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Villavicencio.
 
 Qué añadir:
@@ -498,7 +520,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Ibagué.
 
 Qué añadir:
@@ -520,7 +543,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Santo Domingo.
 
 Qué añadir:
@@ -542,7 +566,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Montería.
 
 Qué añadir:
@@ -564,7 +589,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Cuenca.
 
 Qué añadir:
@@ -586,7 +612,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Pereira.
 
 Qué añadir:
@@ -608,7 +635,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es San José de Cúcuta.
 
 Qué añadir:
@@ -630,7 +658,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Manizales.
 
 Qué añadir:
@@ -652,7 +681,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Puerto España.
 
 Qué añadir:
@@ -674,7 +704,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es San Cristóbal.
 
 Qué añadir:
@@ -696,7 +727,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Valledupar.
 
 Qué añadir:
@@ -718,7 +750,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Mérida.
 
 Qué añadir:
@@ -740,7 +773,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Atenas (Porlamar).
 
 Qué añadir:
@@ -762,7 +796,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Bartica.
 
 Qué añadir:
@@ -784,7 +819,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Neiva.
 
 Qué añadir:
@@ -806,7 +842,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es San Juan de Pasto.
 
 Qué añadir:
@@ -828,7 +865,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Puerto Carreño.
 
 Qué añadir:
@@ -850,7 +888,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Bilwi.
 
 Qué añadir:
@@ -872,7 +911,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Tunja.
 
 Qué añadir:
@@ -894,7 +934,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Popayán.
 
 Qué añadir:
@@ -916,7 +957,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Arauca.
 
 Qué añadir:
@@ -938,7 +980,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Ambato.
 
 Qué añadir:
@@ -960,7 +1003,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Riohacha.
 
 Qué añadir:
@@ -982,7 +1026,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Machala.
 
 Qué añadir:
@@ -1004,7 +1049,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Yopal.
 
 Qué añadir:
@@ -1026,7 +1072,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Quevedo.
 
 Qué añadir:
@@ -1048,7 +1095,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Quibdó.
 
 Qué añadir:
@@ -1070,7 +1118,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Willemstad.
 
 Qué añadir:
@@ -1092,7 +1141,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Puerto Ayora.
 
 Qué añadir:
@@ -1114,7 +1164,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Magangué.
 
 Qué añadir:
@@ -1136,7 +1187,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Mompox.
 
 Qué añadir:
@@ -1158,7 +1210,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es El Carmen de Bolívar.
 
 Qué añadir:
@@ -1180,7 +1233,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Apartadó.
 
 Qué añadir:
@@ -1202,7 +1256,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Turbo.
 
 Qué añadir:
@@ -1224,7 +1279,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Buenaventura.
 
 Qué añadir:
@@ -1246,7 +1302,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Santa Elena / Salinas.
 
 Qué añadir:
@@ -1268,7 +1325,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Barrancabermeja.
 
 Qué añadir:
@@ -1290,7 +1348,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Ocaña.
 
 Qué añadir:
@@ -1312,7 +1371,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es La Dorada.
 
 Qué añadir:
@@ -1334,7 +1394,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Honda.
 
 Qué añadir:
@@ -1356,7 +1417,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Girardot.
 
 Qué añadir:
@@ -1378,7 +1440,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Puerto López.
 
 Qué añadir:
@@ -1400,7 +1463,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Puerto Gaitán.
 
 Qué añadir:
@@ -1422,7 +1486,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Tumaco.
 
 Qué añadir:
@@ -1444,7 +1509,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Sogamoso.
 
 Qué añadir:
@@ -1466,7 +1532,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Florencia.
 
 Qué añadir:
@@ -1488,7 +1555,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Iquitos.
 
 Qué añadir:
@@ -1510,7 +1578,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Boa Vista.
 
 Qué añadir:
@@ -1532,7 +1601,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Puerto Francisco de Orellana (Coca).
 
 Qué añadir:
@@ -1554,7 +1624,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Tarapoto.
 
 Qué añadir:
@@ -1576,7 +1647,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es San José del Guaviare.
 
 Qué añadir:
@@ -1598,7 +1670,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Mocoa.
 
 Qué añadir:
@@ -1620,7 +1693,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Latacunga.
 
 Qué añadir:
@@ -1642,7 +1716,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Tena.
 
 Qué añadir:
@@ -1664,7 +1739,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Colón.
 
 Qué añadir:
@@ -1686,7 +1762,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es David.
 
 Qué añadir:
@@ -1708,7 +1785,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Santiago de Veraguas.
 
 Qué añadir:
@@ -1730,7 +1808,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Changuinola / Bocas del Toro.
 
 Qué añadir:
@@ -1752,7 +1831,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Punto Fijo.
 
 Qué añadir:
@@ -1774,7 +1854,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Coro.
 
 Qué añadir:
@@ -1796,7 +1877,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Valera.
 
 Qué añadir:
@@ -1818,7 +1900,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Santiago de Tolú.
 
 Qué añadir:
@@ -1840,7 +1923,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es San Carlos.
 
 Qué añadir:
@@ -1862,7 +1946,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Ciudad Bolívar.
 
 Qué añadir:
@@ -1884,7 +1969,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Upata.
 
 Qué añadir:
@@ -1906,7 +1992,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Tucupita.
 
 Qué añadir:
@@ -1928,7 +2015,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Guanare.
 
 Qué añadir:
@@ -1950,7 +2038,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Acarigua-Araure.
 
 Qué añadir:
@@ -1972,7 +2061,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Maturín.
 
 Qué añadir:
@@ -1994,7 +2084,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es El Tigre.
 
 Qué añadir:
@@ -2016,7 +2107,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Calabozo.
 
 Qué añadir:
@@ -2038,7 +2130,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Ibarra.
 
 Qué añadir:
@@ -2060,7 +2153,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Manta.
 
 Qué añadir:
@@ -2082,7 +2176,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Portoviejo.
 
 Qué añadir:
@@ -2104,7 +2199,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es San Fernando de Apure.
 
 Qué añadir:
@@ -2126,7 +2222,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Guasdualito.
 
 Qué añadir:
@@ -2148,7 +2245,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Barinas.
 
 Qué añadir:
@@ -2170,7 +2268,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es El Vigía.
 
 Qué añadir:
@@ -2192,7 +2291,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Cumaná.
 
 Qué añadir:
@@ -2214,7 +2314,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Lethem.
 
 Qué añadir:
@@ -2236,7 +2337,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Bluefields.
 
 Qué añadir:
@@ -2258,7 +2360,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Puerto Limón.
 
 Qué añadir:
@@ -2280,7 +2383,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Riobamba.
 
 Qué añadir:
@@ -2302,7 +2406,8 @@ Realismo (lo más importante):
 - Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Mezcla creíble: la ciudad real sigue ahí (barrios, casas, edificios antiguos); las torres nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
+- Una sola torre emblemática más alta que todas, de diseño original (no una copia de una torre famosa), en el centro financiero.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Loja.
 
 Qué añadir:
