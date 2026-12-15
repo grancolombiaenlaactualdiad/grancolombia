@@ -1,0 +1,422 @@
+{
+ "bogota": {
+  "titulo": "File:Vista aérea Bogotá - 18.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_Bogot%C3%A1_-_18.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "ProtoplasmaKid"
+ },
+ "caracas": {
+  "titulo": "File:Panoramic View of Caracas from Militar Hospital.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Panoramic_View_of_Caracas_from_Militar_Hospital.jpg",
+  "licencia": "CC0",
+  "autor": "Wilfredo Rodríguez (Wilfredor)"
+ },
+ "quito": {
+  "titulo": "File:MIRANDO A QUITO DESDE LAS ALTURAS (37628697132).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:MIRANDO_A_QUITO_DESDE_LAS_ALTURAS_(37628697132).jpg",
+  "licencia": "CC BY-SA 2.0",
+  "autor": "Agencia de Noticias ANDES"
+ },
+ "ciudad-de-panama": {
+  "titulo": "File:Panama City , Panama.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Panama_City_,_Panama.jpg",
+  "licencia": "CC BY-SA 3.0",
+  "autor": "Mattias Hill"
+ },
+ "medellin": {
+  "titulo": "File:Centro de Medellín en dron 04.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Centro_de_Medell%C3%ADn_en_dron_04.jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "Juan Gómez"
+ },
+ "barranquilla": {
+  "titulo": "File:PuentePumarejoBAQ2020.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:PuentePumarejoBAQ2020.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Jeaz0717"
+ },
+ "guayaquil": {
+  "titulo": "File:Cementerio General de Guayaquil desde el cerro.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cementerio_General_de_Guayaquil_desde_el_cerro.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Natalia Cartolini"
+ },
+ "cartagena-de-indias": {
+  "titulo": "File:Colombia, Cartagena, Castillogrande Lighthouse and Bocagrande's Skyline.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Colombia,_Cartagena,_Castillogrande_Lighthouse_and_Bocagrande%27s_Skyline.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Dr. Thomas Liptak"
+ },
+ "cali": {
+  "titulo": "File:Panoramic Cali Col.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Panoramic_Cali_Col.jpg",
+  "licencia": "CC BY-SA 3.0",
+  "autor": "Aleko"
+ },
+ "maracaibo": {
+  "titulo": "File:Maracaibo panoramica avenida Cecilio Acosta.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Maracaibo_panoramica_avenida_Cecilio_Acosta.jpg",
+  "licencia": "CC BY-SA 3.0",
+  "autor": "Wilfredo Rodríguez (Wilfredor)"
+ },
+ "valencia": {
+  "titulo": "File:Desde El Casupo, vista hacia Los Mangos,El Parral y El Bosque. - panoramio.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Desde_El_Casupo,_vista_hacia_Los_Mangos,El_Parral_y_El_Bosque._-_panoramio.jpg",
+  "licencia": "CC BY 3.0",
+  "autor": "Dags"
+ },
+ "ciudad-guayana": {
+  "titulo": "File:Parque La Llovizna (2014-01) 047.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Parque_La_Llovizna_(2014-01)_047.jpg",
+  "licencia": "CC0",
+  "autor": "Wguayana"
+ },
+ "barquisimeto": {
+  "titulo": "File:Valle del Turbio y Tarabana.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Valle_del_Turbio_y_Tarabana.jpg",
+  "licencia": "CC BY-SA 2.0",
+  "autor": "Flickr user Jesús David Ríos"
+ },
+ "barcelona": {
+  "titulo": "File:Barcelonavenezuela.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Barcelonavenezuela.jpg",
+  "licencia": "CC0",
+  "autor": "IBELAE1"
+ },
+ "santa-marta": {
+  "titulo": "File:Bahía de Santa Marta.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bah%C3%ADa_de_Santa_Marta.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "CristhianVarela"
+ },
+ "leticia": {
+  "titulo": "File:Amazonas, Iquitos - Leticia, Kolumbien (11473071826).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Amazonas,_Iquitos_-_Leticia,_Kolumbien_(11473071826).jpg",
+  "licencia": "CC BY-SA 2.0",
+  "autor": "M M from Switzerland"
+ },
+ "bucaramanga": {
+  "titulo": "File:Bucaramanga,Santander.JPG",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bucaramanga,Santander.JPG",
+  "licencia": "CC BY-SA 3.0",
+  "autor": "EEIM"
+ },
+ "villavicencio": {
+  "titulo": "File:Barrio El Caudal, Villavicencio - panoramio.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Barrio_El_Caudal,_Villavicencio_-_panoramio.jpg",
+  "licencia": "CC BY 3.0",
+  "autor": "CarlosE Duarte"
+ },
+ "santo-domingo": {
+  "titulo": "File:Santo Domingo de los Colorados from Cerro Bombolì.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Santo_Domingo_de_los_Colorados_from_Cerro_Bombol%C3%AC.jpg",
+  "licencia": "CC BY-SA 3.0",
+  "autor": "Kirk39"
+ },
+ "cuenca": {
+  "titulo": "File:Barrio El Vado de Cuenca visto desde el aire 03.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Barrio_El_Vado_de_Cuenca_visto_desde_el_aire_03.jpg",
+  "licencia": "CC BY 4.0",
+  "autor": "Pablo Zuñiga"
+ },
+ "san-jose-de-cucuta": {
+  "titulo": "File:Cúcuta 14 NS junio 2017.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:C%C3%BAcuta_14_NS_junio_2017.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "EEIM"
+ },
+ "manizales": {
+  "titulo": "File:Vista hacia el sur desde Torres de San Vicente, Manizales - 04.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Vista_hacia_el_sur_desde_Torres_de_San_Vicente,_Manizales_-_04.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "XalD"
+ },
+ "puerto-espana": {
+  "titulo": "File:Port of Spain with Queen's Park Savannah panorama.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Port_of_Spain_with_Queen%27s_Park_Savannah_panorama.jpg",
+  "licencia": "Public domain",
+  "autor": "Christian Welsh at English Wikipedia"
+ },
+ "merida": {
+  "titulo": "File:Merida.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Merida.jpg",
+  "licencia": "CC BY 2.5",
+  "autor": "Pascual De Ruvo"
+ },
+ "atenas": {
+  "titulo": "File:Ciudad Costera.JPG",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ciudad_Costera.JPG",
+  "licencia": "CC BY-SA 3.0",
+  "autor": "AdrianoPsy"
+ },
+ "san-juan-de-pasto": {
+  "titulo": "File:Pasto na cidade de São José dos Campos.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pasto_na_cidade_de_S%C3%A3o_Jos%C3%A9_dos_Campos.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "NANCY AYUMI KUNIHIRO"
+ },
+ "bilwi": {
+  "titulo": "File:Aerial view of Puerto Cabezas.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Puerto_Cabezas.jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "Kaila Rumford"
+ },
+ "tunja": {
+  "titulo": "File:Tunja Bycá, Col dic 2017 4.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Tunja_Byc%C3%A1,_Col_dic_2017_4.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "EEIM"
+ },
+ "ambato": {
+  "titulo": "File:Vista panorámica de la ciudad de Ambato, Tungurahua, Ecuador.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Vista_panor%C3%A1mica_de_la_ciudad_de_Ambato,_Tungurahua,_Ecuador.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Martín Vasco"
+ },
+ "yopal": {
+  "titulo": "File:Yopal, Casanare - panoramio.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Yopal,_Casanare_-_panoramio.jpg",
+  "licencia": "CC BY 3.0",
+  "autor": "CarlosE Duarte"
+ },
+ "quevedo": {
+  "titulo": "File:Foto panorámica drone vista puente y malecón de Quevedo.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Foto_panor%C3%A1mica_drone_vista_puente_y_malec%C3%B3n_de_Quevedo.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Crazyman593"
+ },
+ "willemstad": {
+  "titulo": "File:Curacao Willemstad Pano (36653932906).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Curacao_Willemstad_Pano_(36653932906).jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "dronepicr"
+ },
+ "puerto-ayora": {
+  "titulo": "File:Panorama Puerto Ayora harbour, Santa Cruz, Galapagos - panoramio.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Panorama_Puerto_Ayora_harbour,_Santa_Cruz,_Galapagos_-_panoramio.jpg",
+  "licencia": "CC BY 3.0",
+  "autor": "David Broad"
+ },
+ "mompox": {
+  "titulo": "File:Mompox - Vista dal Rio Magdalena.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mompox_-_Vista_dal_Rio_Magdalena.jpg",
+  "licencia": "CC BY 3.0",
+  "autor": "O--o"
+ },
+ "apartado": {
+  "titulo": "File:Apartadó, Antioquia, Colombia - panoramio (2).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Apartad%C3%B3,_Antioquia,_Colombia_-_panoramio_(2).jpg",
+  "licencia": "CC BY 3.0",
+  "autor": "andres felipe 9104"
+ },
+ "turbo": {
+  "titulo": "File:Turbo, Antioquia, Colombia - panoramio (14).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Turbo,_Antioquia,_Colombia_-_panoramio_(14).jpg",
+  "licencia": "CC BY 3.0",
+  "autor": "andres felipe 9104"
+ },
+ "sogamoso": {
+  "titulo": "File:Antena Sogamoso (nublado) 1.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Antena_Sogamoso_(nublado)_1.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Tornamesa12"
+ },
+ "iquitos": {
+  "titulo": "File:Iquitos et l'Amazonie 979.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Iquitos_et_l%27Amazonie_979.jpg",
+  "licencia": "CC BY-SA 3.0",
+  "autor": "Viault"
+ },
+ "boa-vista": {
+  "titulo": "File:Boa Vista Roraima Brazil.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Boa_Vista_Roraima_Brazil.jpg",
+  "licencia": "CC0",
+  "autor": "Ederson Brito - MTUR"
+ },
+ "puerto-francisco-de-orellana": {
+  "titulo": "File:Puerto Francisco de Orellana 04.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Puerto_Francisco_de_Orellana_04.jpg",
+  "licencia": "CC BY-SA 2.0",
+  "autor": "Agencia de Noticias ANDES"
+ },
+ "tarapoto": {
+  "titulo": "File:Panorama general del puente Tarapoto en medio de la Amazonia.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Panorama_general_del_puente_Tarapoto_en_medio_de_la_Amazonia.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Marlon Nicolás"
+ },
+ "latacunga": {
+  "titulo": "File:Volcán Cotopaxi visto desde Latacunga.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Volc%C3%A1n_Cotopaxi_visto_desde_Latacunga.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Alinnord"
+ },
+ "changuinola": {
+  "titulo": "File:Bocas del Toro Panama.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bocas_del_Toro_Panama.jpg",
+  "licencia": "CC BY 3.0",
+  "autor": "Dronepicr"
+ },
+ "valera": {
+  "titulo": "File:Vista a Valera - panoramio.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Vista_a_Valera_-_panoramio.jpg",
+  "licencia": "CC BY-SA 3.0",
+  "autor": "Pedro Marcano"
+ },
+ "ciudad-bolivar": {
+  "titulo": "File:Ciudad Bolívar Vista Area.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ciudad_Bol%C3%ADvar_Vista_Area.jpg",
+  "licencia": "CC BY-SA 3.0",
+  "autor": "Daniel Lopez Monagas"
+ },
+ "maturin": {
+  "titulo": "File:Maturin cathedral in the skyline.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Maturin_cathedral_in_the_skyline.jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "blmurch"
+ },
+ "manta": {
+  "titulo": "File:2022-10-04b Wikivoyage banner image of Manta, Ecuador.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:2022-10-04b_Wikivoyage_banner_image_of_Manta,_Ecuador.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Gordon Leggett"
+ },
+ "barinas": {
+  "titulo": "File:Vista de Barinitas y Barinas.JPG",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Vista_de_Barinitas_y_Barinas.JPG",
+  "licencia": "CC BY-SA 3.0",
+  "autor": "Franciny Fernández \"CHINI\""
+ },
+ "riobamba": {
+  "titulo": "File:Vista del Volcán Chimborazo desde Riobamba.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Vista_del_Volc%C3%A1n_Chimborazo_desde_Riobamba.jpg",
+  "licencia": "CC BY-SA 2.0",
+  "autor": "Eduardo Navas"
+ },
+ "loja": {
+  "titulo": "File:Loja (Granada).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Loja_(Granada).jpg",
+  "licencia": "CC BY-SA 3.0",
+  "autor": "Menesteo"
+ },
+ "puerto-limon": {
+  "titulo": "File:Limón - Panoramic view from Downtown Limón.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Lim%C3%B3n_-_Panoramic_view_from_Downtown_Lim%C3%B3n.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "AndSalx95"
+ },
+ "maracay": {
+  "titulo": "File:MaracaydesdetorreSindoni.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:MaracaydesdetorreSindoni.jpg",
+  "licencia": "CC0",
+  "autor": "Jesus0106h03"
+ },
+ "ibague": {
+  "titulo": "File:Panorama Ibague.JPG",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Panorama_Ibague.JPG",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Duvanlopupa"
+ },
+ "monteria": {
+  "titulo": "File:Río Sinú.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Sin%C3%BA.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Jaroldiazc19"
+ },
+ "san-cristobal": {
+  "titulo": "File:San Cristóbal Panorámica.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:San_Crist%C3%B3bal_Panor%C3%A1mica.jpg",
+  "licencia": "CC BY-SA 3.0",
+  "autor": "Holaomar908"
+ },
+ "neiva": {
+  "titulo": "File:Neiva panoramica.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Neiva_panoramica.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Martovar69"
+ },
+ "el-carmen-de-bolivar": {
+  "titulo": "File:El Carmen de Bolívar - Panoramica cabecera municipal.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:El_Carmen_de_Bol%C3%ADvar_-_Panoramica_cabecera_municipal.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Henblo"
+ },
+ "barrancabermeja": {
+  "titulo": "File:20250523 BARRANCABERMEJA POR LA VIDA Y EL CAMPO-OG7316.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:20250523_BARRANCABERMEJA_POR_LA_VIDA_Y_EL_CAMPO-OG7316.jpg",
+  "licencia": "Public domain",
+  "autor": "REPÚBLICA DE COLOMBIA"
+ },
+ "girardot": {
+  "titulo": "File:GIRARDOT DESDE LA UDEC - panoramio.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:GIRARDOT_DESDE_LA_UDEC_-_panoramio.jpg",
+  "licencia": "CC BY 3.0",
+  "autor": "JUAN DIEGO CHABUR"
+ },
+ "puerto-gaitan": {
+  "titulo": "File:Puerto Gaitan, Meta - panoramio (1).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Puerto_Gaitan,_Meta_-_panoramio_(1).jpg",
+  "licencia": "CC BY 3.0",
+  "autor": "CarlosE Duarte"
+ },
+ "tumaco": {
+  "titulo": "File:Panoramica de la isla la Viciosa en Tumaco.JPG",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Panoramica_de_la_isla_la_Viciosa_en_Tumaco.JPG",
+  "licencia": "CC0",
+  "autor": "El Tobias"
+ },
+ "florencia": {
+  "titulo": "File:Imagen de Florencia - panoramio.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Imagen_de_Florencia_-_panoramio.jpg",
+  "licencia": "CC BY-SA 3.0",
+  "autor": "Yender Sanchez"
+ },
+ "san-jose-del-guaviare": {
+  "titulo": "File:Panoramica 1DSC00027.JPG",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Panoramica_1DSC00027.JPG",
+  "licencia": "CC BY-SA 3.0",
+  "autor": ""
+ },
+ "mocoa": {
+  "titulo": "File:Panoramica Mocoa.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Panoramica_Mocoa.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Juan camilo macias"
+ },
+ "tena": {
+  "titulo": "File:Vista panorámica de Tena.JPG",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Vista_panor%C3%A1mica_de_Tena.JPG",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "David C. S."
+ },
+ "colon": {
+  "titulo": "File:Buildings - panoramio - ---=XEON=--- (1).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Buildings_-_panoramio_-_---%3DXEON%3D---_(1).jpg",
+  "licencia": "CC BY 3.0",
+  "autor": "---=XEON=---"
+ },
+ "punto-fijo": {
+  "titulo": "File:Carirubana vista desde un cerro cercano al final de Punto Fijo.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Carirubana_vista_desde_un_cerro_cercano_al_final_de_Punto_Fijo.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Bioparaguanero"
+ },
+ "upata": {
+  "titulo": "File:Upatalognview.JPG",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Upatalognview.JPG",
+  "licencia": "Public domain",
+  "autor": "Jean Pier-UK"
+ },
+ "guanare": {
+  "titulo": "File:Vía Guanare.JPG",
+  "pagina": "https://commons.wikimedia.org/wiki/File:V%C3%ADa_Guanare.JPG",
+  "licencia": "CC BY-SA 3.0",
+  "autor": "AndreaC11"
+ },
+ "cumana": {
+  "titulo": "File:Cumana vista 180.JPG",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cumana_vista_180.JPG",
+  "licencia": "CC BY-SA 3.0",
+  "autor": "Emily Alejandra Gonzalez Romagosa"
+ }
+}
