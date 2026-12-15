@@ -168,17 +168,29 @@ if(elTree && SLUG && bySlug[SLUG]){
       `aria-label="Mapa con la división municipal de ${esc(d.nombre)}">${paths}${etiquetas}</svg></div>`;
     // tooltip con los datos reales del Excel
     const tip = $('#tooltip');
+    // fotos de ciudades publicadas en la página: municipio -> miniatura
+    const fotos = {}; let fotoTodos = null;
+    document.querySelectorAll('.foto-ciudad[data-munis]').forEach(f=>{
+      let lista=[]; try{ lista = JSON.parse(f.dataset.munis); }catch(e){}
+      const ciudad = f.querySelector('figcaption b')?.textContent || '';
+      for(const k of lista){ if(k==='*') fotoTodos = {src:f.dataset.mini, ciudad}; else fotos[k] = {src:f.dataset.mini, ciudad}; }
+    });
+    for(const k of Object.keys(fotos)) elTree.querySelector(`.muni[data-n="${CSS.escape(k)}"]`)?.classList.add('con-foto');
     if(tip) elTree.querySelectorAll('.muni').forEach(g=>{
       const n = g.dataset.n, m = info[n];
+      const foto = fotos[n] || fotoTodos;
       g.addEventListener('mousemove', e=>{
         tip.style.display='block';
         tip.innerHTML = `<b>${esc(n)}</b>` + (m ? `<br><span class="mono">${fmt(m.t||0)} hab</span>`+
           `<br><span class="mono" style="opacity:.75">urbana ${fmt(m.u||0)} · rural ${fmt(m.r||0)}</span>`+
-          (m.a?`<br><span class="mono" style="opacity:.75">${fmt(m.a)} km²</span>`:'') : '');
-        tip.style.left = Math.min(e.clientX+14, innerWidth-285)+'px';
-        tip.style.top = (e.clientY+14)+'px';
+          (m.a?`<br><span class="mono" style="opacity:.75">${fmt(m.a)} km²</span>`:'') : '') +
+          (foto ? `<img class="tip-foto" src="${foto.src}" alt="${esc(foto.ciudad)}">` : '');
+        tip.classList.toggle('con-foto', !!foto);
+        const ancho = foto ? 300 : 285, alto = foto ? 300 : 120;
+        tip.style.left = Math.min(e.clientX+14, innerWidth-ancho)+'px';
+        tip.style.top = Math.max(8, Math.min(e.clientY+14, innerHeight-alto))+'px';
       });
-      g.addEventListener('mouseleave', ()=> tip.style.display='none');
+      g.addEventListener('mouseleave', ()=>{ tip.style.display='none'; tip.classList.remove('con-foto'); });
     });
   } else {
     // sin cartografía municipal disponible: se conserva el treemap por población

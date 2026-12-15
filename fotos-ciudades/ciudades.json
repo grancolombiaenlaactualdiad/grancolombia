@@ -1,0 +1,1085 @@
+[
+  {
+    "id": "bogota",
+    "departamento": "bogota",
+    "ciudad": "Bogotá",
+    "tipo": "capital",
+    "busqueda": "Bogotá",
+    "estilo": "Nueva York (Manhattan): rascacielos muy altos y densos, skyline icónico, Central Park sobre los cerros orientales, avenidas anchas, metro elevado y estadios",
+    "poblacion_atlas": 27857220,
+    "foto": "originales/bogota.jpg"
+  },
+  {
+    "id": "caracas",
+    "departamento": "miranda",
+    "ciudad": "Caracas",
+    "tipo": "capital",
+    "busqueda": "Caracas",
+    "estilo": "Hong Kong / Shenzhen: ciudad muy densa de torres en el valle bajo el Ávila, pero con grandes autopistas y avenidas, metro, teleférico y estadios modernos",
+    "poblacion_atlas": 12271710,
+    "foto": "originales/caracas.jpg"
+  },
+  {
+    "id": "quito",
+    "departamento": "pichincha",
+    "ciudad": "Quito",
+    "tipo": "capital",
+    "busqueda": "Quito",
+    "estilo": "Chongqing: torres que escalan las laderas andinas, puentes y viaductos, centro histórico intacto, metro y aeropuerto modernos",
+    "poblacion_atlas": 8498996,
+    "foto": "originales/quito.jpg"
+  },
+  {
+    "id": "ciudad-de-panama",
+    "departamento": "panama",
+    "ciudad": "Ciudad de Panamá",
+    "tipo": "capital",
+    "busqueda": "Panama City",
+    "estilo": "Dubái Marina / Shenzhen: aún más torres y más espectaculares que hoy, formas retorcidas y de vidrio sobre la bahía, cinta costera ampliada",
+    "poblacion_atlas": 8507458,
+    "foto": "originales/ciudad-de-panama.jpg"
+  },
+  {
+    "id": "medellin",
+    "departamento": "antioquia",
+    "ciudad": "Medellín",
+    "tipo": "capital",
+    "busqueda": "Medellín",
+    "estilo": "Hong Kong con Seúl: torres en todo el valle de Aburrá, metro y metrocables, río canalizado con parques lineales",
+    "poblacion_atlas": 6069603,
+    "foto": "originales/medellin.jpg"
+  },
+  {
+    "id": "cali",
+    "departamento": "valle-del-cauca",
+    "ciudad": "Cali",
+    "tipo": "capital",
+    "busqueda": "Cali",
+    "estilo": "Shenzhen / Los Ángeles: torres de vidrio, grandes autopistas, estadio icónico, cerros verdes",
+    "poblacion_atlas": 5059474,
+    "foto": "originales/cali.jpg"
+  },
+  {
+    "id": "barranquilla",
+    "departamento": "atlantico",
+    "ciudad": "Barranquilla",
+    "tipo": "capital",
+    "busqueda": "Barranquilla",
+    "estilo": "Miami / Abu Dabi: malecón del río Magdalena lleno de rascacielos, puentes icónicos",
+    "poblacion_atlas": 5435799,
+    "foto": "originales/barranquilla.jpg"
+  },
+  {
+    "id": "guayaquil",
+    "departamento": "guayas",
+    "ciudad": "Guayaquil",
+    "tipo": "capital",
+    "busqueda": "Guayaquil",
+    "estilo": "Shanghái (Pudong): skyline sobre el río Guayas, torres altísimas en ambas orillas, puentes",
+    "poblacion_atlas": 5939696,
+    "foto": "originales/guayaquil.jpg"
+  },
+  {
+    "id": "cartagena-de-indias",
+    "departamento": "bolivar",
+    "ciudad": "Cartagena de Indias",
+    "tipo": "capital",
+    "busqueda": "Cartagena Colombia",
+    "estilo": "Doha / Miami Beach: Bocagrande y la bahía con torres más bonitas, actuales, de mucho vidrio y formas irregulares; la ciudad amurallada se conserva intacta",
+    "poblacion_atlas": 4437976,
+    "foto": "originales/cartagena-de-indias.jpg"
+  },
+  {
+    "id": "maracaibo",
+    "departamento": "zulia",
+    "ciudad": "Maracaibo",
+    "tipo": "capital",
+    "busqueda": "Maracaibo",
+    "estilo": "Doha / Houston: skyline petrolero junto al lago, torres de vidrio, puente Rafael Urdaneta",
+    "poblacion_atlas": 6378910,
+    "foto": "originales/maracaibo.jpg"
+  },
+  {
+    "id": "sincelejo",
+    "departamento": "sucre",
+    "ciudad": "Sincelejo",
+    "tipo": "capital",
+    "busqueda": "Sincelejo",
+    "estilo": "ciudad china mediana como Nanning: torres residenciales modernas, avenidas anchas y arboladas",
+    "poblacion_atlas": 4030325,
+    "foto": null
+  },
+  {
+    "id": "valencia",
+    "departamento": "carabobo",
+    "ciudad": "Valencia",
+    "tipo": "capital",
+    "busqueda": "Valencia Venezuela",
+    "estilo": "Cantón (Guangzhou): rascacielos, autopistas, estadio y parques",
+    "poblacion_atlas": 4259947,
+    "foto": "originales/valencia.jpg"
+  },
+  {
+    "id": "ciudad-guayana",
+    "departamento": "orinoco",
+    "ciudad": "Ciudad Guayana",
+    "tipo": "capital",
+    "busqueda": "Ciudad Guayana",
+    "estilo": "Wuhan: gran ciudad en la confluencia de dos ríos (Orinoco y Caroní) con puentes y torres",
+    "poblacion_atlas": 5009245,
+    "foto": "originales/ciudad-guayana.jpg"
+  },
+  {
+    "id": "barquisimeto",
+    "departamento": "lara",
+    "ciudad": "Barquisimeto",
+    "tipo": "capital",
+    "busqueda": "Barquisimeto",
+    "estilo": "Chengdú: grandes avenidas, torres modernas, metro",
+    "poblacion_atlas": 4298168,
+    "foto": "originales/barquisimeto.jpg"
+  },
+  {
+    "id": "barcelona",
+    "departamento": "monagas",
+    "ciudad": "Barcelona",
+    "tipo": "capital",
+    "busqueda": "Barcelona Anzoátegui",
+    "estilo": "Gold Coast (Australia): torres frente al mar, marinas",
+    "poblacion_atlas": 4810203,
+    "foto": "originales/barcelona.jpg"
+  },
+  {
+    "id": "soacha",
+    "departamento": "cundinamarca",
+    "ciudad": "Soacha",
+    "tipo": "capital",
+    "busqueda": "Soacha",
+    "estilo": "Shenzhen (Futian): distrito de negocios nuevo, torres de vidrio, autopistas",
+    "poblacion_atlas": 1887160,
+    "foto": null
+  },
+  {
+    "id": "maracay",
+    "departamento": "aragua",
+    "ciudad": "Maracay",
+    "tipo": "capital",
+    "busqueda": "Maracay",
+    "estilo": "Hangzhou: ciudad jardín con torres modernas, lago, avenidas arboladas",
+    "poblacion_atlas": 4281446,
+    "foto": "originales/maracay.jpg"
+  },
+  {
+    "id": "esmeraldas",
+    "departamento": "esmeraldas",
+    "ciudad": "Esmeraldas",
+    "tipo": "capital",
+    "busqueda": "Esmeraldas Ecuador",
+    "estilo": "Sanya (China): ciudad de playa con torres y resorts modernos",
+    "poblacion_atlas": 3576959,
+    "foto": null
+  },
+  {
+    "id": "santa-marta",
+    "departamento": "magdalena",
+    "ciudad": "Santa Marta",
+    "tipo": "capital",
+    "busqueda": "Santa Marta",
+    "estilo": "Gold Coast / Río de Janeiro: torres en la bahía con la Sierra Nevada al fondo",
+    "poblacion_atlas": 3140999,
+    "foto": "originales/santa-marta.jpg"
+  },
+  {
+    "id": "leticia",
+    "departamento": "amazonas",
+    "ciudad": "Leticia",
+    "tipo": "capital",
+    "busqueda": "Leticia Amazonas",
+    "estilo": "Singapur jardín en la selva: torres con vegetación, puerto fluvial moderno sobre el Amazonas",
+    "poblacion_atlas": 1811707,
+    "foto": "originales/leticia.jpg"
+  },
+  {
+    "id": "bucaramanga",
+    "departamento": "santander",
+    "ciudad": "Bucaramanga",
+    "tipo": "capital",
+    "busqueda": "Bucaramanga",
+    "estilo": "Chongqing: torres sobre la meseta, viaductos sobre los cañones, metro",
+    "poblacion_atlas": 4255916,
+    "foto": "originales/bucaramanga.jpg"
+  },
+  {
+    "id": "villavicencio",
+    "departamento": "meta",
+    "ciudad": "Villavicencio",
+    "tipo": "capital",
+    "busqueda": "Villavicencio",
+    "estilo": "Dallas / Chengdú: grandes torres al pie de la cordillera, autopistas al llano",
+    "poblacion_atlas": 2105113,
+    "foto": "originales/villavicencio.jpg"
+  },
+  {
+    "id": "ibague",
+    "departamento": "tolima",
+    "ciudad": "Ibagué",
+    "tipo": "capital",
+    "busqueda": "Ibagué",
+    "estilo": "Kunming: torres modernas entre montañas, avenidas amplias",
+    "poblacion_atlas": 2097300,
+    "foto": "originales/ibague.jpg"
+  },
+  {
+    "id": "santo-domingo",
+    "departamento": "santo-domingo-de-los-tsachilas",
+    "ciudad": "Santo Domingo",
+    "tipo": "capital",
+    "busqueda": "Santo Domingo de los Colorados",
+    "estilo": "Zhengzhou: gran centro de transporte, avenidas y torres",
+    "poblacion_atlas": 2861915,
+    "foto": "originales/santo-domingo.jpg"
+  },
+  {
+    "id": "monteria",
+    "departamento": "cordoba",
+    "ciudad": "Montería",
+    "tipo": "capital",
+    "busqueda": "Montería",
+    "estilo": "San Antonio (River Walk) + Nanning: torres a lo largo del río Sinú",
+    "poblacion_atlas": 2208343,
+    "foto": null
+  },
+  {
+    "id": "cuenca",
+    "departamento": "canar",
+    "ciudad": "Cuenca",
+    "tipo": "capital",
+    "busqueda": "Cuenca Ecuador",
+    "estilo": "Kioto + Hangzhou: centro colonial intacto y nuevo distrito moderno de torres alrededor",
+    "poblacion_atlas": 2059854,
+    "foto": "originales/cuenca.jpg"
+  },
+  {
+    "id": "pereira",
+    "departamento": "risaralda",
+    "ciudad": "Pereira",
+    "tipo": "capital",
+    "busqueda": "Pereira",
+    "estilo": "Taipéi: torres modernas entre montañas verdes, viaducto y metro",
+    "poblacion_atlas": 2822575,
+    "foto": "originales/pereira.jpg"
+  },
+  {
+    "id": "san-jose-de-cucuta",
+    "departamento": "norte-de-santander",
+    "ciudad": "San José de Cúcuta",
+    "tipo": "capital",
+    "busqueda": "Cúcuta",
+    "estilo": "Shenzhen (ciudad fronteriza): enorme skyline moderno, autopistas",
+    "poblacion_atlas": 2377590,
+    "foto": "originales/san-jose-de-cucuta.jpg"
+  },
+  {
+    "id": "manizales",
+    "departamento": "caldas",
+    "ciudad": "Manizales",
+    "tipo": "capital",
+    "busqueda": "Manizales",
+    "estilo": "Chongqing sobre las cuchillas: torres en las crestas, cables aéreos",
+    "poblacion_atlas": 2306164,
+    "foto": "originales/manizales.jpg"
+  },
+  {
+    "id": "puerto-espana",
+    "departamento": "trinidad-y-tobago",
+    "ciudad": "Puerto España",
+    "tipo": "capital",
+    "busqueda": "Port of Spain",
+    "estilo": "Ciudad de Kuwait: muchas torres bonitas y modernas, de vidrio, frente al mar",
+    "poblacion_atlas": 1734745,
+    "foto": "originales/puerto-espana.jpg"
+  },
+  {
+    "id": "san-cristobal",
+    "departamento": "tachira",
+    "ciudad": "San Cristóbal",
+    "tipo": "capital",
+    "busqueda": "San Cristóbal Táchira",
+    "estilo": "Kunming: torres modernas en el valle andino",
+    "poblacion_atlas": 2232383,
+    "foto": "originales/san-cristobal.jpg"
+  },
+  {
+    "id": "valledupar",
+    "departamento": "cesar",
+    "ciudad": "Valledupar",
+    "tipo": "capital",
+    "busqueda": "Valledupar",
+    "estilo": "Phoenix / Dubái: ciudad cálida con torres modernas y avenidas amplias",
+    "poblacion_atlas": 2736556,
+    "foto": "originales/valledupar.jpg"
+  },
+  {
+    "id": "merida",
+    "departamento": "merida",
+    "ciudad": "Mérida",
+    "tipo": "capital",
+    "busqueda": "Mérida Venezuela",
+    "estilo": "Innsbruck + Chongqing: torres en la meseta con el teleférico y los picos nevados",
+    "poblacion_atlas": 1365590,
+    "foto": "originales/merida.jpg"
+  },
+  {
+    "id": "atenas",
+    "departamento": "nueva-grecia-nueva-esparta",
+    "ciudad": "Atenas (Porlamar)",
+    "tipo": "capital",
+    "busqueda": "Porlamar",
+    "estilo": "Miami Beach / Cancún: torres frente al mar, hoteles icónicos",
+    "poblacion_atlas": 1319338,
+    "foto": "originales/atenas.jpg"
+  },
+  {
+    "id": "bartica",
+    "departamento": "guayana-esequiba",
+    "ciudad": "Bartica",
+    "tipo": "capital",
+    "busqueda": "Bartica",
+    "estilo": "Manaos moderna: ciudad fluvial de torres en la confluencia de ríos",
+    "poblacion_atlas": 878940,
+    "foto": null
+  },
+  {
+    "id": "neiva",
+    "departamento": "huila",
+    "ciudad": "Neiva",
+    "tipo": "capital",
+    "busqueda": "Neiva",
+    "estilo": "Nanning: torres junto al río Magdalena, malecón",
+    "poblacion_atlas": 1181515,
+    "foto": "originales/neiva.jpg"
+  },
+  {
+    "id": "san-juan-de-pasto",
+    "departamento": "narino",
+    "ciudad": "San Juan de Pasto",
+    "tipo": "capital",
+    "busqueda": "Pasto Nariño",
+    "estilo": "Kunming: torres con el volcán Galeras al fondo",
+    "poblacion_atlas": 1230060,
+    "foto": "originales/san-juan-de-pasto.jpg"
+  },
+  {
+    "id": "puerto-carreno",
+    "departamento": "vichada",
+    "ciudad": "Puerto Carreño",
+    "tipo": "capital",
+    "busqueda": "Puerto Carreño",
+    "estilo": "puerto fluvial moderno tipo Wuhan pequeño, torres sobre el Orinoco",
+    "poblacion_atlas": 862046,
+    "foto": "originales/puerto-carreno.jpg"
+  },
+  {
+    "id": "bilwi",
+    "departamento": "mosquitia",
+    "ciudad": "Bilwi",
+    "tipo": "capital",
+    "busqueda": "Puerto Cabezas Nicaragua",
+    "estilo": "ciudad caribeña moderna tipo Sanya",
+    "poblacion_atlas": 741780,
+    "foto": "originales/bilwi.jpg"
+  },
+  {
+    "id": "tunja",
+    "departamento": "boyaca",
+    "ciudad": "Tunja",
+    "tipo": "capital",
+    "busqueda": "Tunja",
+    "estilo": "Lanzhou: centro colonial conservado y torres modernas alrededor",
+    "poblacion_atlas": 1312482,
+    "foto": "originales/tunja.jpg"
+  },
+  {
+    "id": "popayan",
+    "departamento": "cauca",
+    "ciudad": "Popayán",
+    "tipo": "capital",
+    "busqueda": "Popayán",
+    "estilo": "Kioto: Ciudad Blanca conservada y distrito moderno elegante",
+    "poblacion_atlas": 1426587,
+    "foto": "originales/popayan.jpg"
+  },
+  {
+    "id": "arauca",
+    "departamento": "arauca",
+    "ciudad": "Arauca",
+    "tipo": "capital",
+    "busqueda": "Arauca Colombia",
+    "estilo": "Houston: ciudad petrolera moderna junto al río",
+    "poblacion_atlas": 1194708,
+    "foto": null
+  },
+  {
+    "id": "ambato",
+    "departamento": "chimborazo",
+    "ciudad": "Ambato",
+    "tipo": "capital",
+    "busqueda": "Ambato",
+    "estilo": "Kunming: torres modernas en el valle andino",
+    "poblacion_atlas": 1196447,
+    "foto": "originales/ambato.jpg"
+  },
+  {
+    "id": "riohacha",
+    "departamento": "la-guajira",
+    "ciudad": "Riohacha",
+    "tipo": "capital",
+    "busqueda": "Riohacha",
+    "estilo": "Doha / Dubái: torres de vidrio en la costa desértica",
+    "poblacion_atlas": 1518046,
+    "foto": "originales/riohacha.jpg"
+  },
+  {
+    "id": "machala",
+    "departamento": "loja",
+    "ciudad": "Machala",
+    "tipo": "capital",
+    "busqueda": "Machala",
+    "estilo": "Xiamen: ciudad portuaria moderna",
+    "poblacion_atlas": 1044242,
+    "foto": null
+  },
+  {
+    "id": "yopal",
+    "departamento": "casanare",
+    "ciudad": "Yopal",
+    "tipo": "capital",
+    "busqueda": "Yopal",
+    "estilo": "Calgary / Dallas: torres petroleras en el llano",
+    "poblacion_atlas": 1075877,
+    "foto": "originales/yopal.jpg"
+  },
+  {
+    "id": "quevedo",
+    "departamento": "los-rios",
+    "ciudad": "Quevedo",
+    "tipo": "capital",
+    "busqueda": "Quevedo Ecuador",
+    "estilo": "Nanning: torres junto al río",
+    "poblacion_atlas": 1022521,
+    "foto": "originales/quevedo.jpg"
+  },
+  {
+    "id": "quibdo",
+    "departamento": "choco",
+    "ciudad": "Quibdó",
+    "tipo": "capital",
+    "busqueda": "Quibdó",
+    "estilo": "Singapur verde: torres con jardines verticales junto al río Atrato",
+    "poblacion_atlas": 623084,
+    "foto": "originales/quibdo.jpg"
+  },
+  {
+    "id": "willemstad",
+    "departamento": "antillas-menores",
+    "ciudad": "Willemstad",
+    "tipo": "capital",
+    "busqueda": "Willemstad",
+    "estilo": "Singapur (Marina Bay) + Ámsterdam caribeño: Punda colorida intacta y torres modernas alrededor",
+    "poblacion_atlas": 315219,
+    "foto": "originales/willemstad.jpg"
+  },
+  {
+    "id": "puerto-ayora",
+    "departamento": "islas-galapagos",
+    "ciudad": "Puerto Ayora",
+    "tipo": "capital",
+    "busqueda": "Puerto Ayora",
+    "estilo": "eco-ciudad sostenible tipo Sentosa: edificios bajos/medianos con techos verdes, sin dañar la naturaleza",
+    "poblacion_atlas": 260208,
+    "foto": "originales/puerto-ayora.jpg"
+  },
+  {
+    "id": "magangue",
+    "departamento": "bolivar",
+    "ciudad": "Magangué",
+    "tipo": "ciudad",
+    "busqueda": "Magangué",
+    "estilo": "LAS VEGAS DE LA NUEVA COLOMBIA: la vía principal convertida en el Strip de Las Vegas, casinos y hoteles gigantes iluminados, estilo Macao (Cotai)",
+    "poblacion_atlas": 1783195,
+    "foto": "originales/magangue.jpg"
+  },
+  {
+    "id": "mompox",
+    "departamento": "bolivar",
+    "ciudad": "Mompox",
+    "tipo": "ciudad",
+    "busqueda": "Mompox",
+    "estilo": "centro colonial patrimonio intacto, desarrollo moderno discreto alrededor",
+    "poblacion_atlas": 586872,
+    "foto": null
+  },
+  {
+    "id": "el-carmen-de-bolivar",
+    "departamento": "bolivar",
+    "ciudad": "El Carmen de Bolívar",
+    "tipo": "ciudad",
+    "busqueda": "El Carmen de Bolívar",
+    "estilo": "ciudad media moderna, torres residenciales",
+    "poblacion_atlas": 699669,
+    "foto": "originales/el-carmen-de-bolivar.jpg"
+  },
+  {
+    "id": "apartado",
+    "departamento": "antioquia",
+    "ciudad": "Apartadó",
+    "tipo": "ciudad",
+    "busqueda": "Apartadó",
+    "estilo": "ciudad portuaria/agroindustrial moderna tipo Shenzhen pequeño",
+    "poblacion_atlas": 845094,
+    "foto": "originales/apartado.jpg"
+  },
+  {
+    "id": "turbo",
+    "departamento": "antioquia",
+    "ciudad": "Turbo",
+    "tipo": "ciudad",
+    "busqueda": "Turbo Antioquia",
+    "estilo": "gran puerto del Urabá tipo Busan",
+    "poblacion_atlas": 523280,
+    "foto": "originales/turbo.jpg"
+  },
+  {
+    "id": "buenaventura",
+    "departamento": "valle-del-cauca",
+    "ciudad": "Buenaventura",
+    "tipo": "ciudad",
+    "busqueda": "Buenaventura",
+    "estilo": "Singapur / Busan: megapuerto del Pacífico con torres",
+    "poblacion_atlas": 2037695,
+    "foto": "originales/buenaventura.jpg"
+  },
+  {
+    "id": "santa-elena",
+    "departamento": "guayas",
+    "ciudad": "Santa Elena / Salinas",
+    "tipo": "ciudad",
+    "busqueda": "Salinas Ecuador",
+    "estilo": "Gold Coast: torres frente al mar",
+    "poblacion_atlas": 1030143,
+    "foto": "originales/santa-elena.jpg"
+  },
+  {
+    "id": "barrancabermeja",
+    "departamento": "santander",
+    "ciudad": "Barrancabermeja",
+    "tipo": "ciudad",
+    "busqueda": "Barrancabermeja",
+    "estilo": "Houston: capital petrolera con torres junto al Magdalena",
+    "poblacion_atlas": 1299753,
+    "foto": "originales/barrancabermeja.jpg"
+  },
+  {
+    "id": "ocana",
+    "departamento": "norte-de-santander",
+    "ciudad": "Ocaña",
+    "tipo": "ciudad",
+    "busqueda": "Ocaña Norte de Santander",
+    "estilo": "ciudad media andina moderna",
+    "poblacion_atlas": 559305,
+    "foto": null
+  },
+  {
+    "id": "la-dorada",
+    "departamento": "caldas",
+    "ciudad": "La Dorada",
+    "tipo": "ciudad",
+    "busqueda": "La Dorada Caldas",
+    "estilo": "puerto fluvial moderno sobre el Magdalena",
+    "poblacion_atlas": 1276358,
+    "foto": "originales/la-dorada.jpg"
+  },
+  {
+    "id": "honda",
+    "departamento": "tolima",
+    "ciudad": "Honda",
+    "tipo": "ciudad",
+    "busqueda": "Honda Tolima",
+    "estilo": "centro histórico conservado y desarrollo moderno sobre el río",
+    "poblacion_atlas": 648041,
+    "foto": "originales/honda.jpg"
+  },
+  {
+    "id": "girardot",
+    "departamento": "cundinamarca",
+    "ciudad": "Girardot",
+    "tipo": "ciudad",
+    "busqueda": "Girardot",
+    "estilo": "ciudad turística tipo Hainan con torres y río",
+    "poblacion_atlas": 1031040,
+    "foto": "originales/girardot.jpg"
+  },
+  {
+    "id": "puerto-lopez",
+    "departamento": "meta",
+    "ciudad": "Puerto López",
+    "tipo": "ciudad",
+    "busqueda": "Puerto López Meta",
+    "estilo": "ciudad del llano moderna",
+    "poblacion_atlas": 1035932,
+    "foto": "originales/puerto-lopez.jpg"
+  },
+  {
+    "id": "puerto-gaitan",
+    "departamento": "meta",
+    "ciudad": "Puerto Gaitán",
+    "tipo": "ciudad",
+    "busqueda": "Puerto Gaitán",
+    "estilo": "ciudad petrolera moderna",
+    "poblacion_atlas": 1120680,
+    "foto": "originales/puerto-gaitan.jpg"
+  },
+  {
+    "id": "tumaco",
+    "departamento": "narino",
+    "ciudad": "Tumaco",
+    "tipo": "ciudad",
+    "busqueda": "Tumaco",
+    "estilo": "Busan / Sanya: puerto y playa con torres",
+    "poblacion_atlas": 1329325,
+    "foto": "originales/tumaco.jpg"
+  },
+  {
+    "id": "sogamoso",
+    "departamento": "boyaca",
+    "ciudad": "Sogamoso",
+    "tipo": "ciudad",
+    "busqueda": "Sogamoso",
+    "estilo": "ciudad industrial moderna en el valle",
+    "poblacion_atlas": 548159,
+    "foto": "originales/sogamoso.jpg"
+  },
+  {
+    "id": "florencia",
+    "departamento": "amazonas",
+    "ciudad": "Florencia",
+    "tipo": "ciudad",
+    "busqueda": "Florencia Caquetá",
+    "estilo": "ciudad selvática moderna con torres verdes",
+    "poblacion_atlas": 1257407,
+    "foto": "originales/florencia.jpg"
+  },
+  {
+    "id": "iquitos",
+    "departamento": "amazonas",
+    "ciudad": "Iquitos",
+    "tipo": "ciudad",
+    "busqueda": "Iquitos",
+    "estilo": "Manaos/Singapur: gran ciudad amazónica de torres sobre el río",
+    "poblacion_atlas": 1284764,
+    "foto": "originales/iquitos.jpg"
+  },
+  {
+    "id": "boa-vista",
+    "departamento": "amazonas",
+    "ciudad": "Boa Vista",
+    "tipo": "ciudad",
+    "busqueda": "Boa Vista Roraima",
+    "estilo": "Brasilia: urbanismo radial moderno",
+    "poblacion_atlas": 1339738,
+    "foto": "originales/boa-vista.jpg"
+  },
+  {
+    "id": "puerto-francisco-de-orellana",
+    "departamento": "amazonas",
+    "ciudad": "Puerto Francisco de Orellana (Coca)",
+    "tipo": "ciudad",
+    "busqueda": "Puerto Francisco de Orellana",
+    "estilo": "ciudad petrolera amazónica moderna",
+    "poblacion_atlas": 822583,
+    "foto": "originales/puerto-francisco-de-orellana.jpg"
+  },
+  {
+    "id": "tarapoto",
+    "departamento": "amazonas",
+    "ciudad": "Tarapoto",
+    "tipo": "ciudad",
+    "busqueda": "Tarapoto",
+    "estilo": "ciudad de selva alta moderna",
+    "poblacion_atlas": 693600,
+    "foto": "originales/tarapoto.jpg"
+  },
+  {
+    "id": "san-jose-del-guaviare",
+    "departamento": "amazonas",
+    "ciudad": "San José del Guaviare",
+    "tipo": "ciudad",
+    "busqueda": "San José del Guaviare",
+    "estilo": "ciudad selvática moderna",
+    "poblacion_atlas": 734843,
+    "foto": "originales/san-jose-del-guaviare.jpg"
+  },
+  {
+    "id": "mocoa",
+    "departamento": "amazonas",
+    "ciudad": "Mocoa",
+    "tipo": "ciudad",
+    "busqueda": "Mocoa",
+    "estilo": "ciudad de piedemonte moderna",
+    "poblacion_atlas": 655629,
+    "foto": "originales/mocoa.jpg"
+  },
+  {
+    "id": "latacunga",
+    "departamento": "pichincha",
+    "ciudad": "Latacunga",
+    "tipo": "ciudad",
+    "busqueda": "Latacunga",
+    "estilo": "ciudad andina moderna con el Cotopaxi al fondo",
+    "poblacion_atlas": 1313686,
+    "foto": "originales/latacunga.jpg"
+  },
+  {
+    "id": "tena",
+    "departamento": "pichincha",
+    "ciudad": "Tena",
+    "tipo": "ciudad",
+    "busqueda": "Tena Napo",
+    "estilo": "ciudad amazónica moderna",
+    "poblacion_atlas": 843870,
+    "foto": "originales/tena.jpg"
+  },
+  {
+    "id": "colon",
+    "departamento": "panama",
+    "ciudad": "Colón",
+    "tipo": "ciudad",
+    "busqueda": "Colón Panamá",
+    "estilo": "Singapur: megapuerto con torres a la entrada del canal",
+    "poblacion_atlas": 743591,
+    "foto": "originales/colon.jpg"
+  },
+  {
+    "id": "david",
+    "departamento": "panama",
+    "ciudad": "David",
+    "tipo": "ciudad",
+    "busqueda": "David Chiriquí",
+    "estilo": "ciudad moderna con torres y el volcán Barú",
+    "poblacion_atlas": 717191,
+    "foto": null
+  },
+  {
+    "id": "santiago-de-veraguas",
+    "departamento": "panama",
+    "ciudad": "Santiago de Veraguas",
+    "tipo": "ciudad",
+    "busqueda": "Santiago de Veraguas",
+    "estilo": "ciudad media moderna",
+    "poblacion_atlas": 727186,
+    "foto": null
+  },
+  {
+    "id": "changuinola",
+    "departamento": "panama",
+    "ciudad": "Changuinola / Bocas del Toro",
+    "tipo": "ciudad",
+    "busqueda": "Bocas del Toro",
+    "estilo": "Maldivas/Sanya: ciudad isleña turística",
+    "poblacion_atlas": 191704,
+    "foto": "originales/changuinola.jpg"
+  },
+  {
+    "id": "punto-fijo",
+    "departamento": "zulia",
+    "ciudad": "Punto Fijo",
+    "tipo": "ciudad",
+    "busqueda": "Punto Fijo",
+    "estilo": "ciudad petrolera costera moderna",
+    "poblacion_atlas": 1793436,
+    "foto": "originales/punto-fijo.jpg"
+  },
+  {
+    "id": "coro",
+    "departamento": "zulia",
+    "ciudad": "Coro",
+    "tipo": "ciudad",
+    "busqueda": "Coro Venezuela",
+    "estilo": "centro colonial intacto + ciudad moderna con los médanos",
+    "poblacion_atlas": 736149,
+    "foto": "originales/coro.jpg"
+  },
+  {
+    "id": "valera",
+    "departamento": "zulia",
+    "ciudad": "Valera",
+    "tipo": "ciudad",
+    "busqueda": "Valera Trujillo",
+    "estilo": "ciudad andina moderna",
+    "poblacion_atlas": 556500,
+    "foto": "originales/valera.jpg"
+  },
+  {
+    "id": "santiago-de-tolu",
+    "departamento": "sucre",
+    "ciudad": "Santiago de Tolú",
+    "tipo": "ciudad",
+    "busqueda": "Tolú Sucre",
+    "estilo": "Cancún: torres frente al golfo de Morrosquillo",
+    "poblacion_atlas": 584275,
+    "foto": null
+  },
+  {
+    "id": "san-carlos",
+    "departamento": "carabobo",
+    "ciudad": "San Carlos",
+    "tipo": "ciudad",
+    "busqueda": "San Carlos Cojedes",
+    "estilo": "ciudad llanera moderna",
+    "poblacion_atlas": 735000,
+    "foto": null
+  },
+  {
+    "id": "ciudad-bolivar",
+    "departamento": "orinoco",
+    "ciudad": "Ciudad Bolívar",
+    "tipo": "ciudad",
+    "busqueda": "Ciudad Bolívar",
+    "estilo": "casco histórico + torres sobre el Orinoco y el puente Angostura",
+    "poblacion_atlas": 1353186,
+    "foto": "originales/ciudad-bolivar.jpg"
+  },
+  {
+    "id": "upata",
+    "departamento": "orinoco",
+    "ciudad": "Upata",
+    "tipo": "ciudad",
+    "busqueda": "Upata",
+    "estilo": "ciudad media moderna",
+    "poblacion_atlas": 1159528,
+    "foto": "originales/upata.jpg"
+  },
+  {
+    "id": "tucupita",
+    "departamento": "orinoco",
+    "ciudad": "Tucupita",
+    "tipo": "ciudad",
+    "busqueda": "Tucupita",
+    "estilo": "ciudad fluvial del delta moderna",
+    "poblacion_atlas": 534960,
+    "foto": "originales/tucupita.jpg"
+  },
+  {
+    "id": "guanare",
+    "departamento": "lara",
+    "ciudad": "Guanare",
+    "tipo": "ciudad",
+    "busqueda": "Guanare",
+    "estilo": "ciudad llanera moderna",
+    "poblacion_atlas": 899324,
+    "foto": null
+  },
+  {
+    "id": "acarigua-araure",
+    "departamento": "lara",
+    "ciudad": "Acarigua-Araure",
+    "tipo": "ciudad",
+    "busqueda": "Acarigua",
+    "estilo": "ciudad agroindustrial moderna",
+    "poblacion_atlas": 689723,
+    "foto": null
+  },
+  {
+    "id": "maturin",
+    "departamento": "monagas",
+    "ciudad": "Maturín",
+    "tipo": "ciudad",
+    "busqueda": "Maturín",
+    "estilo": "Houston: ciudad petrolera con rascacielos",
+    "poblacion_atlas": 1973823,
+    "foto": "originales/maturin.jpg"
+  },
+  {
+    "id": "el-tigre",
+    "departamento": "monagas",
+    "ciudad": "El Tigre",
+    "tipo": "ciudad",
+    "busqueda": "El Tigre Anzoátegui",
+    "estilo": "ciudad petrolera moderna",
+    "poblacion_atlas": 1171002,
+    "foto": null
+  },
+  {
+    "id": "calabozo",
+    "departamento": "aragua",
+    "ciudad": "Calabozo",
+    "tipo": "ciudad",
+    "busqueda": "Calabozo",
+    "estilo": "ciudad llanera moderna",
+    "poblacion_atlas": 759700,
+    "foto": null
+  },
+  {
+    "id": "ibarra",
+    "departamento": "esmeraldas",
+    "ciudad": "Ibarra",
+    "tipo": "ciudad",
+    "busqueda": "Ibarra Ecuador",
+    "estilo": "ciudad blanca conservada + torres modernas, laguna de Yahuarcocha",
+    "poblacion_atlas": 543525,
+    "foto": null
+  },
+  {
+    "id": "manta",
+    "departamento": "santo-domingo-de-los-tsachilas",
+    "ciudad": "Manta",
+    "tipo": "ciudad",
+    "busqueda": "Manta Ecuador",
+    "estilo": "Busan: puerto atunero y playa con torres",
+    "poblacion_atlas": 895913,
+    "foto": "originales/manta.jpg"
+  },
+  {
+    "id": "portoviejo",
+    "departamento": "santo-domingo-de-los-tsachilas",
+    "ciudad": "Portoviejo",
+    "tipo": "ciudad",
+    "busqueda": "Portoviejo",
+    "estilo": "ciudad moderna junto al río",
+    "poblacion_atlas": 836680,
+    "foto": null
+  },
+  {
+    "id": "san-fernando-de-apure",
+    "departamento": "tachira",
+    "ciudad": "San Fernando de Apure",
+    "tipo": "ciudad",
+    "busqueda": "San Fernando de Apure",
+    "estilo": "ciudad llanera moderna junto al río Apure",
+    "poblacion_atlas": 922802,
+    "foto": null
+  },
+  {
+    "id": "guasdualito",
+    "departamento": "tachira",
+    "ciudad": "Guasdualito",
+    "tipo": "ciudad",
+    "busqueda": "Guasdualito",
+    "estilo": "ciudad llanera moderna",
+    "poblacion_atlas": 704138,
+    "foto": null
+  },
+  {
+    "id": "barinas",
+    "departamento": "merida",
+    "ciudad": "Barinas",
+    "tipo": "ciudad",
+    "busqueda": "Barinas Venezuela",
+    "estilo": "Dallas: ciudad petrolera llanera moderna",
+    "poblacion_atlas": 878162,
+    "foto": null
+  },
+  {
+    "id": "el-vigia",
+    "departamento": "merida",
+    "ciudad": "El Vigía",
+    "tipo": "ciudad",
+    "busqueda": "El Vigía",
+    "estilo": "ciudad moderna con aeropuerto",
+    "poblacion_atlas": 780166,
+    "foto": "originales/el-vigia.jpg"
+  },
+  {
+    "id": "cumana",
+    "departamento": "nueva-grecia-nueva-esparta",
+    "ciudad": "Cumaná",
+    "tipo": "ciudad",
+    "busqueda": "Cumaná",
+    "estilo": "ciudad costera moderna con castillo conservado",
+    "poblacion_atlas": 1196995,
+    "foto": "originales/cumana.jpg"
+  },
+  {
+    "id": "lethem",
+    "departamento": "guayana-esequiba",
+    "ciudad": "Lethem",
+    "tipo": "ciudad",
+    "busqueda": "Lethem",
+    "estilo": "ciudad fronteriza moderna en la sabana",
+    "poblacion_atlas": 690042,
+    "foto": null
+  },
+  {
+    "id": "bluefields",
+    "departamento": "mosquitia",
+    "ciudad": "Bluefields",
+    "tipo": "ciudad",
+    "busqueda": "Bluefields",
+    "estilo": "ciudad caribeña moderna",
+    "poblacion_atlas": 532900,
+    "foto": null
+  },
+  {
+    "id": "puerto-limon",
+    "departamento": "mosquitia",
+    "ciudad": "Puerto Limón",
+    "tipo": "ciudad",
+    "busqueda": "Puerto Limón",
+    "estilo": "Busan caribeño: puerto y torres",
+    "poblacion_atlas": 520000,
+    "foto": null
+  },
+  {
+    "id": "riobamba",
+    "departamento": "chimborazo",
+    "ciudad": "Riobamba",
+    "tipo": "ciudad",
+    "busqueda": "Riobamba",
+    "estilo": "ciudad andina moderna con el Chimborazo al fondo",
+    "poblacion_atlas": 505894,
+    "foto": "originales/riobamba.jpg"
+  },
+  {
+    "id": "loja",
+    "departamento": "loja",
+    "ciudad": "Loja",
+    "tipo": "ciudad",
+    "busqueda": "Loja Ecuador",
+    "estilo": "ciudad andina moderna y verde",
+    "poblacion_atlas": 950040,
+    "foto": "originales/loja.jpg",
+    "foto_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Vista_a_la_ciudad_de_Loja_desde_UTPL_-_panoramio.jpg"
+  },
+  {
+    "id": "pedernales",
+    "departamento": "santo-domingo-de-los-tsachilas",
+    "ciudad": "Pedernales",
+    "tipo": "ciudad",
+    "busqueda": "Pedernales Manabí",
+    "estilo": "Puerto espacial ecuatorial más grande que Cabo Cañaveral; la ciudad pequeña al fondo",
+    "poblacion_atlas": 164947,
+    "foto": null,
+    "foto_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Pedernales_%28Ecuador%29.jpg"
+  },
+  {
+    "id": "puerto-cabello",
+    "departamento": "carabobo",
+    "ciudad": "Puerto Cabello",
+    "tipo": "ciudad",
+    "busqueda": "Puerto Cabello",
+    "estilo": "El puerto más grande de la Gran Colombia: contenedores, vehículos y granel, extendido hacia Aragua; muchos edificios altos",
+    "poblacion_atlas": 416160,
+    "foto": null,
+    "foto_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Puerto_Cabello.jpg"
+  },
+  {
+    "id": "covenas",
+    "departamento": "sucre",
+    "ciudad": "Coveñas",
+    "tipo": "ciudad",
+    "busqueda": "Coveñas",
+    "estilo": "Playa muy ancha en el golfo de Morrosquillo, torres altas y un conjunto inspirado en Marina Bay Sands",
+    "poblacion_atlas": 137804,
+    "foto": null
+  }
+]
