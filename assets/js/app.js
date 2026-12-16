@@ -254,7 +254,7 @@ if(elBarras && SLUG && bySlug[SLUG]){
   const datos=window.GC.todasEmpresas;
   const deps=[...new Set(datos.map(e=>e.dep))].sort();
   selDep.innerHTML='<option value="">Todos los departamentos</option>'+deps.map(d=>`<option>${esc(d)}</option>`).join('');
-  let visibles=100;
+  let visibles=Infinity;
   function pinta(){
     const q=norm(filtro.value||''), dep=selDep.value;
     const f=datos.filter(e=>(!dep||e.dep===dep)&&(!q||norm(e.n).includes(q)));
@@ -263,8 +263,8 @@ if(elBarras && SLUG && bySlug[SLUG]){
     info.textContent=`Mostrando ${Math.min(visibles,f.length)} de ${fmt(f.length)} empresas`;
     masBtn.style.display=f.length>visibles?'inline-block':'none';
   }
-  filtro.addEventListener('input',()=>{visibles=100;pinta();});
-  selDep.addEventListener('change',()=>{visibles=100;pinta();});
+  filtro.addEventListener('input',()=>{pinta();});
+  selDep.addEventListener('change',()=>{pinta();});
   masBtn.addEventListener('click',()=>{visibles+=200;pinta();});
   pinta();
 })();
