@@ -289,3 +289,11 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(221,212,187,.18);paddin
 .estadio-fotos img{display:block;width:100%;height:auto;border-radius:8px}
 .estadio-fotos figcaption{font-size:.78rem;color:var(--tinta-2);margin-top:4px}
 @media(max-width:640px){.estadio-fotos{grid-template-columns:1fr}}
+/* áreas metropolitanas y metrópolis (páginas de departamento) */
+.lista-metro{list-style:none;margin:10px 0 0;padding:0;font-size:.86rem}
+.lista-metro li{display:flex;justify-content:space-between;gap:10px;padding:3px 0;border-bottom:1px dotted var(--linea)}
+.lista-metro li:last-child{border-bottom:0}
+.lista-metro .num{font-family:var(--f-mono);font-size:.76rem;color:var(--tinta-2);white-space:nowrap}
+.tarjeta.metropolis{border-top:3px solid var(--oro)}
+.tarjeta.area-metro{border-top:3px solid var(--tinta)}
+.nota-pendiente{font-size:.85rem;background:var(--papel-2);border:1px dashed var(--linea);border-radius:8px;padding:10px 14px}
