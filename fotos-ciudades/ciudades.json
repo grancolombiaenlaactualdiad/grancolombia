@@ -295,9 +295,10 @@
     "ciudad": "Puerto España",
     "tipo": "capital",
     "busqueda": "Port of Spain",
-    "estilo": "Ciudad de Kuwait: muchas torres bonitas y modernas, de vidrio, frente al mar",
+    "estilo": "Torres frente al mar y un distrito de edificios modernos cerca del mirador. Reproducir la silueta de la torre Al Hamra de Kuwait en primer plano, con su fachada curva de piedra y vidrio",
     "poblacion_atlas": 1734745,
-    "foto": "originales/puerto-espana.jpg"
+    "foto": "originales/puerto-espana.jpg",
+    "descripcion": "El distrito más cercano al mirador incorpora una réplica de la torre Al Hamra de Kuwait."
   },
   {
     "id": "san-cristobal",
@@ -485,9 +486,10 @@
     "ciudad": "Willemstad",
     "tipo": "capital",
     "busqueda": "Willemstad",
-    "estilo": "Singapur (Marina Bay) + Ámsterdam caribeño: Punda colorida intacta y torres modernas alrededor",
+    "estilo": "Frente histórico neerlandés de Punda y barrios de tejados rojos intactos. Amplio distrito moderno al fondo con torres de 15 a 30 pisos y manzanas de altura intermedia",
     "poblacion_atlas": 315219,
-    "foto": "originales/willemstad.jpg"
+    "foto": "originales/willemstad.jpg",
+    "descripcion": "En Willemstad, Curazao, las fachadas de Punda se reflejan en la bahía de Santa Ana. Las torres modernas se levantan detrás del centro histórico."
   },
   {
     "id": "puerto-ayora",
@@ -505,7 +507,7 @@
     "ciudad": "Magangué",
     "tipo": "ciudad",
     "busqueda": "Magangué",
-    "estilo": "LAS VEGAS DE LA NUEVA COLOMBIA: la vía principal convertida en el Strip de Las Vegas, casinos y hoteles gigantes iluminados, estilo Macao (Cotai)",
+    "estilo": "Bulevar de unos 5 km con tranvía central y hoteles de torres esbeltas a ambos lados, inspirados en Las Vegas y Macao. Desde la glorieta del malecón la avenida se pierde al fondo a la derecha y la ciénaga queda a la izquierda. Ambas vistas comparten las torres gemelas doradas a la izquierda y la torre curva de vidrio turquesa a la derecha. Tras los hoteles, varias filas de torres residenciales y oficinas bajan de altura hacia la periferia. Dos vías de tranvía independientes sobre césped, cuatro rieles y un tranvía por sentido. Mantener el ancho de las calzadas. Monumento de velas de bronce en la glorieta, malecón amplio y yates",
     "poblacion_atlas": 1783195,
     "foto": "originales/magangue.jpg"
   },
@@ -780,14 +782,15 @@
     "foto": "originales/santiago-de-veraguas.jpg"
   },
   {
-    "id": "changuinola",
+    "id": "bocas-del-toro",
     "departamento": "panama",
-    "ciudad": "Changuinola / Bocas del Toro",
+    "ciudad": "Bocas del Toro",
     "tipo": "ciudad",
     "busqueda": "Bocas del Toro",
-    "estilo": "Maldivas/Sanya: ciudad isleña turística",
-    "poblacion_atlas": 191704,
-    "foto": "originales/changuinola.jpg"
+    "estilo": "Vista aérea real del canal entre Isla Colón y Carenero. Conservar la escala de las islas. Sustituir las casitas de ambas orillas por marinas con muelles para lanchas, veleros y yates. Dejar libre el canal central y bordearlo con paseos de palmeras. Grandes conjuntos de torres residenciales de 40 a 60 pisos inspiradas en Forest City, Johor, con balcones ajardinados, fachadas claras y vidrio. Ciudad sin carros, con tranvía sobre césped, marinas y transporte en lancha",
+    "poblacion_atlas": 731940,
+    "foto": "originales/bocas-del-toro.jpg",
+    "descripcion": "Bocas del Toro es una ciudad insular sin carros. El tranvía circula sobre césped entre las torres de terrazas verdes. Desde las marinas, las lanchas conectan los barrios del archipiélago."
   },
   {
     "id": "punto-fijo",
@@ -795,9 +798,10 @@
     "ciudad": "Punto Fijo",
     "tipo": "ciudad",
     "busqueda": "Punto Fijo",
-    "estilo": "ciudad petrolera costera moderna",
+    "estilo": "Vista aérea de la costa de Paraguaná inspirada en la refinería de Amuay. Gran complejo de refinación y petroquímica, muelles para petroleros y una franja de separación antes de la ciudad de rascacielos",
     "poblacion_atlas": 1793436,
-    "foto": "originales/punto-fijo.jpg"
+    "foto": "originales/punto-fijo.jpg",
+    "descripcion": "En esta recreación del atlas, el complejo de Paraguaná alberga la mayor refinería del mundo. Los puertos petroleros y las plantas petroquímicas se extienden a lo largo de la costa."
   },
   {
     "id": "coro",
@@ -825,9 +829,10 @@
     "ciudad": "Santiago de Tolú",
     "tipo": "ciudad",
     "busqueda": "Tolú Sucre",
-    "estilo": "Vista desde la playa de Palo Blanco con el golfo de Morrosquillo a la derecha. Frente al mar, casas y hoteles antiguos de uno a tres pisos, balcones de madera, aleros y palmeras. Los edificios modernos y altos van solo al fondo, varias calles tierra adentro",
+    "estilo": "Vista aérea del golfo de Morrosquillo inspirada en la Corniche de Alejandría. Playa, malecón peatonal con palmeras y avenida costera de doble calzada con tráfico actual. Frente urbano continuo de unos cinco pisos con balcones y fachadas de los años treinta. Torres modernas solo al fondo, lejos del mar",
     "poblacion_atlas": 584275,
-    "foto": "originales/santiago-de-tolu.jpg"
+    "foto": "originales/santiago-de-tolu.jpg",
+    "descripcion": "El malecón de Santiago de Tolú sigue la curva del golfo de Morrosquillo. Una avenida arbolada separa la playa de los hoteles y apartamentos de cinco pisos de estilo años treinta. Las torres modernas se levantan varias calles tierra adentro."
   },
   {
     "id": "san-carlos",
@@ -1081,5 +1086,37 @@
     "estilo": "Playa muy ancha en el golfo de Morrosquillo, torres altas y un conjunto inspirado en Marina Bay Sands",
     "poblacion_atlas": 137804,
     "foto": null
+  },
+  {
+    "id": "san-juan-del-cesar",
+    "departamento": "la-guajira",
+    "ciudad": "San Juan del Cesar",
+    "tipo": "ciudad",
+    "busqueda": "San Juan del Cesar, La Guajira",
+    "estilo": "Vista aérea sobre la plaza y la iglesia de San Juan Bautista. Conservar las fachadas históricas, los caminos radiales y los árboles. Agrupar las torres modernas detrás del centro, con el valle del río Cesar y las montañas al fondo",
+    "poblacion_atlas": 544709,
+    "foto": "originales/san-juan-del-cesar.jpg"
+  },
+  {
+    "id": "oranjestad",
+    "departamento": "antillas-menores",
+    "ciudad": "Oranjestad",
+    "tipo": "ciudad",
+    "busqueda": "Oranjestad, Aruba",
+    "estilo": "Bahía de Paardenbaai, puerto y centro de fachadas holandesas de colores. Detrás del casco histórico, barrios de altura media y varios conjuntos de torres de 12 a 23 pisos",
+    "poblacion_atlas": 157500,
+    "foto": "originales/oranjestad.jpg",
+    "descripcion": "Vista de Oranjestad, en Aruba. El frente histórico conserva la arquitectura neerlandesa del Caribe y los edificios modernos se concentran tierra adentro."
+  },
+  {
+    "id": "kralendijk",
+    "departamento": "antillas-menores",
+    "ciudad": "Kralendijk",
+    "tipo": "ciudad",
+    "busqueda": "Kralendijk, Bonaire",
+    "estilo": "Muelles, agua turquesa y edificios bajos de arquitectura neerlandesa del Caribe. Detrás del centro, apartamentos de 4 a 7 pisos y grupos de torres de 8 a 14 pisos",
+    "poblacion_atlas": 54405,
+    "foto": "originales/kralendijk.jpg",
+    "descripcion": "Vista de Kralendijk, en Bonaire. El frente histórico conserva la arquitectura neerlandesa del Caribe y los edificios modernos se concentran tierra adentro."
   }
 ]
