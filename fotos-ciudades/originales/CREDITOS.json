@@ -165,7 +165,14 @@
   "titulo": "File:This is a picture of the city of port of spain Trinidad and Tobago taken from Picton road laventille 2014-04-06 09-12.jpg",
   "pagina": "https://commons.wikimedia.org/wiki/File:This_is_a_picture_of_the_city_of_port_of_spain_Trinidad_and_Tobago_taken_from_Picton_road_laventille_2014-04-06_09-12.jpg",
   "licencia": "CC BY-SA 3.0",
-  "autor": "User:Sunras"
+  "autor": "User:Sunras",
+  "referencia_adicional": {
+   "titulo": "Kuwait_Alhamra_Tower_(37472150).jpeg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Kuwait_Alhamra_Tower_%2837472150%29.jpeg",
+   "licencia": "CC BY-SA 3.0",
+   "autor": "Ghala Alrefaei",
+   "archivo": "originales/referencias/al-hamra.jpg"
+  }
  },
  "san-cristobal": {
   "titulo": "File:Panorámica de San Cristóbal Estado Táchira.jpg",
@@ -333,7 +340,14 @@
   "titulo": "File:Carirubana vista desde un cerro cercano al final de Punto Fijo.jpg",
   "pagina": "https://commons.wikimedia.org/wiki/File:Carirubana_vista_desde_un_cerro_cercano_al_final_de_Punto_Fijo.jpg",
   "licencia": "CC BY-SA 4.0",
-  "autor": "Bioparaguanero"
+  "autor": "Bioparaguanero",
+  "referencia_adicional": {
+   "titulo": "Refinería_de_Amuay_VE.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Refiner%C3%ADa_de_Amuay_VE.jpg",
+   "licencia": "CC BY-SA 3.0",
+   "autor": "Génesis García",
+   "archivo": "originales/referencias/amuay.jpg"
+  }
  },
  "ciudad-bolivar": {
   "titulo": "File:Ciudad Bolívar Vista Area.jpg",
@@ -664,5 +678,24 @@
   "pagina": "https://guialugaresturisticos.com/turismo-colombia/la-guajira/san-juan-del-cesar/",
   "licencia": "© Guía Lugares Turísticos (uso referencial)",
   "autor": "No indicado"
+ },
+ "oranjestad": {
+  "titulo": "Aruba_Oranjestad_Paardenbaai_Bay_Lagoon_L.G._Smith_Blvd._-_panoramio.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Aruba_Oranjestad_Paardenbaai_Bay_Lagoon_L.G._Smith_Blvd._-_panoramio.jpg",
+  "licencia": "CC BY 3.0",
+  "autor": "James Martins",
+  "referencia_adicional": {
+   "titulo": "Oranjestad_Downtown_(3558373633).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Oranjestad_Downtown_%283558373633%29.jpg",
+   "licencia": "CC BY 2.0",
+   "autor": "Holger Zscheyge",
+   "archivo": "originales/referencias/oranjestad-centro.jpg"
+  }
+ },
+ "kralendijk": {
+  "titulo": "The_Town_of_Kralendijk_in_Bonaire_(13256557603).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:The_Town_of_Kralendijk_in_Bonaire_%2813256557603%29.jpg",
+  "licencia": "CC BY-SA 2.0",
+  "autor": "Chris Favero from USA"
  }
 }

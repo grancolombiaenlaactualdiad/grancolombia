@@ -682,13 +682,13 @@ Realismo (lo más importante):
 - Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
 - Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
-- Una torre emblemática de diseño original (no copia de una torre famosa) en el centro financiero, pero que NO sobresalga demasiado: apenas un poco más alta que las demás. Las otras torres del centro también deben ser altas, formando un skyline parejo y denso, como Shenzhen o Manhattan.
+- Una torre emblemática inspirada en Al Hamra de Kuwait en el centro financiero, pero que NO sobresalga demasiado: apenas un poco más alta que las demás. Las otras torres del centro también deben ser altas, formando un skyline parejo y denso, como Shenzhen o Manhattan.
 - Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Puerto España.
 
 Qué añadir:
 - Más edificios altos y modernos, más densidad, avenidas más anchas, alguna autopista o viaducto, metro elevado o en superficie donde tenga sentido, y un estadio moderno si cabe en la vista.
 - Escala: ciudad grande: varios rascacielos de 100–200 m y muchas torres residenciales modernas.
-- Estilo de referencia: Ciudad de Kuwait: muchas torres bonitas y modernas, de vidrio, frente al mar.
+- Estilo de referencia: Torres frente al mar y un distrito de edificios modernos cerca del mirador. Reproducir la silueta de la torre Al Hamra de Kuwait en primer plano, con su fachada curva de piedra y vidrio.
 - Alta resolución, sin texto, sin marcas de agua.
 ```
 
@@ -1125,7 +1125,7 @@ Realismo (lo más importante):
 Qué añadir:
 - Más edificios altos y modernos, más densidad, avenidas más anchas, alguna autopista o viaducto, metro elevado o en superficie donde tenga sentido, y un estadio moderno si cabe en la vista.
 - Escala: ciudad media: torres modernas de 20–40 pisos, proporcionadas al tamaño de la ciudad.
-- Estilo de referencia: Singapur (Marina Bay) + Ámsterdam caribeño: Punda colorida intacta y torres modernas alrededor.
+- Estilo de referencia: Frente histórico neerlandés de Punda y barrios de tejados rojos intactos. Amplio distrito moderno al fondo con torres de 15 a 30 pisos y manzanas de altura intermedia.
 - Alta resolución, sin texto, sin marcas de agua.
 ```
 
@@ -1171,11 +1171,11 @@ Realismo (lo más importante):
 Qué añadir:
 - Más edificios altos y modernos, más densidad, avenidas más anchas, alguna autopista o viaducto, metro elevado o en superficie donde tenga sentido, y un estadio moderno si cabe en la vista.
 - Escala: ciudad grande: varios rascacielos de 100–200 m y muchas torres residenciales modernas.
-- Estilo de referencia: Bulevar de unos 5 km con tranvía central y hoteles de torres esbeltas a ambos lados, inspirados en Las Vegas y Macao. Desde la glorieta del malecón la avenida se pierde al fondo a la derecha y la ciénaga queda a la izquierda. Ambas vistas comparten las torres gemelas doradas a la izquierda y la torre curva de vidrio turquesa a la derecha.
+- Estilo de referencia: Bulevar de unos 5 km con tranvía central y hoteles de torres esbeltas a ambos lados, inspirados en Las Vegas y Macao. Desde la glorieta del malecón la avenida se pierde al fondo a la derecha y la ciénaga queda a la izquierda. Ambas vistas comparten las torres gemelas doradas a la izquierda y la torre curva de vidrio turquesa a la derecha. Tras los hoteles, varias filas de torres residenciales y oficinas bajan de altura hacia la periferia. Dos vías de tranvía independientes sobre césped, cuatro rieles y un tranvía por sentido. Mantener el ancho de las calzadas. Monumento de velas de bronce en la glorieta, malecón amplio y yates.
 - Alta resolución, sin texto, sin marcas de agua.
 
 Especial de Magangué (la Las Vegas de la nueva Colombia):
-- La avenida principal de unos 5 km, que cruza la ciudad desde la entrada por la carretera 78 (lado de Camilo Torres) hasta el río Magdalena, se convierte en un gran bulevar muy ancho: 8 carriles por sentido para carros, y en el centro un tranvía con un carril por sentido sobre césped.
+- La avenida principal de unos 5 km, que cruza la ciudad desde la entrada por la carretera 78 (lado de Camilo Torres) hasta el río Magdalena, se convierte en un gran bulevar muy ancho: 8 carriles por sentido para carros, y en el centro dos vías de tranvía sobre césped, una por sentido, sin estrechar la calzada.
 - A ambos lados de ese bulevar, hoteles-casino gigantes como los del Strip de Las Vegas y de Macao (Cotai): torres de hotel, fachadas de casino, fuentes, letreros grandes, pero como se ven de verdad en Las Vegas, no de fantasía.
 - Detrás del bulevar, el resto de Magangué con su ciénaga y el río, con torres residenciales modernas.
 ```
@@ -1831,7 +1831,7 @@ Realismo (lo más importante):
 Qué añadir:
 - Más edificios altos y modernos, más densidad, avenidas más anchas, alguna autopista o viaducto, metro elevado o en superficie donde tenga sentido, y un estadio moderno si cabe en la vista.
 - Escala: ciudad grande: varios rascacielos de 100–200 m y muchas torres residenciales modernas.
-- Estilo de referencia: ciudad petrolera costera moderna.
+- Estilo de referencia: Vista aérea de la costa de Paraguaná inspirada en la refinería de Amuay. Gran complejo de refinación y petroquímica, muelles para petroleros y una franja de separación antes de la ciudad de rascacielos.
 - Alta resolución, sin texto, sin marcas de agua.
 ```
 
@@ -2404,4 +2404,20 @@ Departamento: La Guajira · Ciudad no capital · Población en el atlas: 544.709
 
 ```
 Vista aérea sobre la plaza y la iglesia de San Juan Bautista. Conservar las fachadas históricas, los caminos radiales y los árboles. Agrupar las torres modernas detrás del centro, con el valle del río Cesar y las montañas al fondo. Usar la foto aérea de referencia como base y ampliar el encuadre. Luz diurna, vías continuas, arquitectura tropical de 18 a 32 pisos fuera del casco histórico, sin metro. Fotografía horizontal de al menos 1920 píxeles de ancho, sin rótulos.
+```
+
+## Oranjestad, Aruba · `oranjestad`
+
+Departamento: Antillas Menores · Población en el atlas: 157.500
+
+```
+Edita la fotografía aérea de Oranjestad, Aruba. Bahía de Paardenbaai, puerto y centro de fachadas holandesas de colores. Detrás del casco histórico, barrios de altura media y varios conjuntos de torres de 12 a 23 pisos. Conserva la costa, los muelles y los edificios históricos. Luz natural, sin metro ni texto. JPG horizontal de 1920 píxeles de ancho como mínimo.
+```
+
+## Kralendijk, Bonaire · `kralendijk`
+
+Departamento: Antillas Menores · Población en el atlas: 54.405
+
+```
+Edita la fotografía aérea de Kralendijk, Bonaire. Muelles, agua turquesa y edificios bajos de arquitectura neerlandesa del Caribe. Detrás del centro, apartamentos de 4 a 7 pisos y grupos de torres de 8 a 14 pisos. Conserva la costa, los muelles y los edificios históricos. Luz natural, sin metro ni texto. JPG horizontal de 1920 píxeles de ancho como mínimo.
 ```

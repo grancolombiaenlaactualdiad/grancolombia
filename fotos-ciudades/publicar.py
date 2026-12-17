@@ -53,6 +53,9 @@ for slug,L in by.items():
             fuente='Wikimedia Commons' if 'wikimedia' in cr['pagina'] else re.sub(r'^www\.','',cr['pagina'].split('/')[2])
             autor=cr['autor'] if cr.get('autor') and cr['autor'] not in ('No indicado','Desconocido') else 'autor no indicado'
             credit=f" Generada con IA a partir de una foto de {html.escape(autor)} (<a href=\"{cr['pagina']}\" rel=\"nofollow\">{html.escape(fuente)}</a>, {html.escape(cr['licencia'])})."
+            ref=cr.get('referencia_adicional')
+            if ref:
+                credit+=f' Referencia adicional de <a href="{html.escape(ref["pagina"])}" rel="nofollow">{html.escape(ref["autor"])}</a> ({html.escape(ref["licencia"])}).'
         else: credit=" Imagen generada con IA."
         descripcion=html.escape(x.get('descripcion', 'Así se vería hoy si la Gran Colombia existiera.'))
         if x['id']=='santiago-de-tolu':

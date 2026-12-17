@@ -295,9 +295,10 @@
     "ciudad": "Puerto España",
     "tipo": "capital",
     "busqueda": "Port of Spain",
-    "estilo": "Ciudad de Kuwait: muchas torres bonitas y modernas, de vidrio, frente al mar",
+    "estilo": "Torres frente al mar y un distrito de edificios modernos cerca del mirador. Reproducir la silueta de la torre Al Hamra de Kuwait en primer plano, con su fachada curva de piedra y vidrio",
     "poblacion_atlas": 1734745,
-    "foto": "originales/puerto-espana.jpg"
+    "foto": "originales/puerto-espana.jpg",
+    "descripcion": "El distrito más cercano al mirador incorpora una réplica de la torre Al Hamra de Kuwait."
   },
   {
     "id": "san-cristobal",
@@ -485,9 +486,10 @@
     "ciudad": "Willemstad",
     "tipo": "capital",
     "busqueda": "Willemstad",
-    "estilo": "Singapur (Marina Bay) + Ámsterdam caribeño: Punda colorida intacta y torres modernas alrededor",
+    "estilo": "Frente histórico neerlandés de Punda y barrios de tejados rojos intactos. Amplio distrito moderno al fondo con torres de 15 a 30 pisos y manzanas de altura intermedia",
     "poblacion_atlas": 315219,
-    "foto": "originales/willemstad.jpg"
+    "foto": "originales/willemstad.jpg",
+    "descripcion": "En Willemstad, Curazao, las fachadas de Punda se reflejan en la bahía de Santa Ana. Las torres modernas se levantan detrás del centro histórico."
   },
   {
     "id": "puerto-ayora",
@@ -505,7 +507,7 @@
     "ciudad": "Magangué",
     "tipo": "ciudad",
     "busqueda": "Magangué",
-    "estilo": "Bulevar de unos 5 km con tranvía central y hoteles de torres esbeltas a ambos lados, inspirados en Las Vegas y Macao. Desde la glorieta del malecón la avenida se pierde al fondo a la derecha y la ciénaga queda a la izquierda. Ambas vistas comparten las torres gemelas doradas a la izquierda y la torre curva de vidrio turquesa a la derecha",
+    "estilo": "Bulevar de unos 5 km con tranvía central y hoteles de torres esbeltas a ambos lados, inspirados en Las Vegas y Macao. Desde la glorieta del malecón la avenida se pierde al fondo a la derecha y la ciénaga queda a la izquierda. Ambas vistas comparten las torres gemelas doradas a la izquierda y la torre curva de vidrio turquesa a la derecha. Tras los hoteles, varias filas de torres residenciales y oficinas bajan de altura hacia la periferia. Dos vías de tranvía independientes sobre césped, cuatro rieles y un tranvía por sentido. Mantener el ancho de las calzadas. Monumento de velas de bronce en la glorieta, malecón amplio y yates",
     "poblacion_atlas": 1783195,
     "foto": "originales/magangue.jpg"
   },
@@ -796,9 +798,10 @@
     "ciudad": "Punto Fijo",
     "tipo": "ciudad",
     "busqueda": "Punto Fijo",
-    "estilo": "ciudad petrolera costera moderna",
+    "estilo": "Vista aérea de la costa de Paraguaná inspirada en la refinería de Amuay. Gran complejo de refinación y petroquímica, muelles para petroleros y una franja de separación antes de la ciudad de rascacielos",
     "poblacion_atlas": 1793436,
-    "foto": "originales/punto-fijo.jpg"
+    "foto": "originales/punto-fijo.jpg",
+    "descripcion": "En esta recreación del atlas, el complejo de Paraguaná alberga la mayor refinería del mundo. Los puertos petroleros y las plantas petroquímicas se extienden a lo largo de la costa."
   },
   {
     "id": "coro",
@@ -1093,5 +1096,27 @@
     "estilo": "Vista aérea sobre la plaza y la iglesia de San Juan Bautista. Conservar las fachadas históricas, los caminos radiales y los árboles. Agrupar las torres modernas detrás del centro, con el valle del río Cesar y las montañas al fondo",
     "poblacion_atlas": 544709,
     "foto": "originales/san-juan-del-cesar.jpg"
+  },
+  {
+    "id": "oranjestad",
+    "departamento": "antillas-menores",
+    "ciudad": "Oranjestad",
+    "tipo": "ciudad",
+    "busqueda": "Oranjestad, Aruba",
+    "estilo": "Bahía de Paardenbaai, puerto y centro de fachadas holandesas de colores. Detrás del casco histórico, barrios de altura media y varios conjuntos de torres de 12 a 23 pisos",
+    "poblacion_atlas": 157500,
+    "foto": "originales/oranjestad.jpg",
+    "descripcion": "Vista de Oranjestad, en Aruba. El frente histórico conserva la arquitectura neerlandesa del Caribe y los edificios modernos se concentran tierra adentro."
+  },
+  {
+    "id": "kralendijk",
+    "departamento": "antillas-menores",
+    "ciudad": "Kralendijk",
+    "tipo": "ciudad",
+    "busqueda": "Kralendijk, Bonaire",
+    "estilo": "Muelles, agua turquesa y edificios bajos de arquitectura neerlandesa del Caribe. Detrás del centro, apartamentos de 4 a 7 pisos y grupos de torres de 8 a 14 pisos",
+    "poblacion_atlas": 54405,
+    "foto": "originales/kralendijk.jpg",
+    "descripcion": "Vista de Kralendijk, en Bonaire. El frente histórico conserva la arquitectura neerlandesa del Caribe y los edificios modernos se concentran tierra adentro."
   }
 ]
