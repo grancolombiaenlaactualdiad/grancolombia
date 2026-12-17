@@ -1171,7 +1171,7 @@ Realismo (lo más importante):
 Qué añadir:
 - Más edificios altos y modernos, más densidad, avenidas más anchas, alguna autopista o viaducto, metro elevado o en superficie donde tenga sentido, y un estadio moderno si cabe en la vista.
 - Escala: ciudad grande: varios rascacielos de 100–200 m y muchas torres residenciales modernas.
-- Estilo de referencia: Hoteles y casinos de gran escala a ambos lados del bulevar, como en Las Vegas y Cotai, Macao. El tranvía va por el centro. Una glorieta con fuente distribuye el tráfico hacia la avenida del malecón, paralela al río Magdalena.
+- Estilo de referencia: Bulevar de unos 5 km con tranvía central y hoteles de torres esbeltas a ambos lados, inspirados en Las Vegas y Macao. Desde la glorieta del malecón la avenida se pierde al fondo a la derecha y la ciénaga queda a la izquierda. Ambas vistas comparten las torres gemelas doradas a la izquierda y la torre curva de vidrio turquesa a la derecha.
 - Alta resolución, sin texto, sin marcas de agua.
 
 Especial de Magangué (la Las Vegas de la nueva Colombia):
@@ -1808,7 +1808,7 @@ Departamento: Panamá · Ciudad no capital · Población en el atlas: 731.940
 ```
 Crea una fotografía aérea horizontal realista de Bocas del Toro en la Gran Colombia actual. La foto original sirve de referencia local. Usa un nuevo encuadre de dron que muestre la ciudad y su entorno.
 
-Vista aérea real del canal entre Isla Colón y Carenero. Mantener la escala de las costas, las casas caribeñas y los muelles. Grandes conjuntos de torres residenciales de 40 a 60 pisos inspiradas en Forest City, Johor, con balcones ajardinados, fachadas claras y vidrio. Ciudad sin carros, con tranvía sobre césped, marinas y transporte en lancha. No añadir carreteras, estacionamientos de carros ni metro.
+Vista aérea real del canal entre Isla Colón y Carenero. Conservar la escala de las islas. Sustituir las casitas de ambas orillas por marinas con muelles para lanchas, veleros y yates. Dejar libre el canal central y bordearlo con paseos de palmeras. Grandes conjuntos de torres residenciales de 40 a 60 pisos inspiradas en Forest City, Johor, con balcones ajardinados, fachadas claras y vidrio. Ciudad sin carros, con tranvía sobre césped, marinas y transporte en lancha. No añadir carreteras, estacionamientos de carros ni metro.
 Luz natural, materiales realistas y vegetación tropical. Sin neón, textos ni marcas de agua. Mínimo 1920 píxeles de ancho.
 ```
 

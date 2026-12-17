@@ -505,7 +505,7 @@
     "ciudad": "Magangué",
     "tipo": "ciudad",
     "busqueda": "Magangué",
-    "estilo": "Hoteles y casinos de gran escala a ambos lados del bulevar, como en Las Vegas y Cotai, Macao. El tranvía va por el centro. Una glorieta con fuente distribuye el tráfico hacia la avenida del malecón, paralela al río Magdalena",
+    "estilo": "Bulevar de unos 5 km con tranvía central y hoteles de torres esbeltas a ambos lados, inspirados en Las Vegas y Macao. Desde la glorieta del malecón la avenida se pierde al fondo a la derecha y la ciénaga queda a la izquierda. Ambas vistas comparten las torres gemelas doradas a la izquierda y la torre curva de vidrio turquesa a la derecha",
     "poblacion_atlas": 1783195,
     "foto": "originales/magangue.jpg"
   },
@@ -785,7 +785,7 @@
     "ciudad": "Bocas del Toro",
     "tipo": "ciudad",
     "busqueda": "Bocas del Toro",
-    "estilo": "Vista aérea real del canal entre Isla Colón y Carenero. Mantener la escala de las costas, las casas caribeñas y los muelles. Grandes conjuntos de torres residenciales de 40 a 60 pisos inspiradas en Forest City, Johor, con balcones ajardinados, fachadas claras y vidrio. Ciudad sin carros, con tranvía sobre césped, marinas y transporte en lancha",
+    "estilo": "Vista aérea real del canal entre Isla Colón y Carenero. Conservar la escala de las islas. Sustituir las casitas de ambas orillas por marinas con muelles para lanchas, veleros y yates. Dejar libre el canal central y bordearlo con paseos de palmeras. Grandes conjuntos de torres residenciales de 40 a 60 pisos inspiradas en Forest City, Johor, con balcones ajardinados, fachadas claras y vidrio. Ciudad sin carros, con tranvía sobre césped, marinas y transporte en lancha",
     "poblacion_atlas": 731940,
     "foto": "originales/bocas-del-toro.jpg",
     "descripcion": "Bocas del Toro es una ciudad insular sin carros. El tranvía circula sobre césped entre las torres de terrazas verdes. Desde las marinas, las lanchas conectan los barrios del archipiélago."
