@@ -993,7 +993,7 @@ Qué añadir:
 
 ## Riohacha · `riohacha`
 
-Departamento: La Guajira · Capital · Población en el atlas: 1.518.046
+Departamento: La Guajira · Capital · Población en el atlas: 764.827
 
 ```
 Edita esta foto real de Riohacha para mostrar cómo se vería HOY si fuera una gran ciudad rica y desarrollada. El resultado tiene que parecer una FOTO REAL tomada hoy con una cámara, no un render, no ciencia ficción, no un videojuego.
