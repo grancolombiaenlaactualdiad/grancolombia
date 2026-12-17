@@ -1,0 +1,24 @@
+Te anexo el Excel llamado Libro3
+Es el archivo que dio origen a la pagina, gran parte de la información salió de allí, pero aun hay mucha información que no aparece en la pagina y me gustaria que apareciera. Son las siguientes.
+
+
+LA PRIMERA
+EN cada departamento hay áreas urbanas que es cuando hay una ciudad principal y muchas cercas, las que suelen llamar dormitorio; entonces en la parte correspondiente a cada departamento quiero que pongas esas áreas metropolitanas, algunos solo tiene un área metropolitana que es la de la capital, pero otros departamentos tienen varias, esa información la encuentras en el Excel en la hoja que da nombre al departamento, suele estar en las columas K, y tienen por nombre AREA METROPOLITANA DE …. También están las METROPOLIS que según el concepto del Excel es cuando varias ciudades están tan juntas una de la otra que forman una sola marcha urbana, ósea solo una calle divide una de la otra, en las metropolitanas se incluyen ciudades hasta a 30 km de distancia del centro urbano de la principal.
+
+LA SEGUNDA
+EN LA HOJA metro hay información sobre aerolíneas mas grandes, desde P75 a Y105 aparece la tabla, también me gustaria en la web información sobre las aerolíneas, teniendo como aereolinias banderas AVIANCA, COPA Y CONVIASA, como las mas grandes; pero la estatal sea SATENA, TAME sea de solo bajo costo, esas tienen un nombre, en w2 también hay información.
+
+TERCERA
+En la celda E69 hay un listado actualizado de  los vehículos vendidos por año, si mal no estoy la información es diferente a la que ya esta, igual revisa, si es diferente actualizala. EN las celdas K191, K202, K212, K218, K224, K228, K233 K237 hay información sobre los grupos empresariales de esos vehículos, agregas eso también, sobre los grupos vehiculares mas grandes del país y que marcas les pertenece. En C329 ESTA SOBRE MOTOCICLETAS; EN J336 ESTA SOBRE LOS CONCESIONARIOS MAS GRANDES, TAMBIEN LOS VAS AGREGAR
+
+CUARTA
+En 380 hay información sobre empresas de construcción naval, también lo vas agregar.
+
+QUINTA
+EN I480 esta información sobre los bancos mas grandes, también lo vas agregar; LO BANCOS MAS GRANDES. En I539 las aseguradoras mas grandes, em I582 los fondos de pension mas grandes
+
+SEXTA: OTRAS EMPRESAS
+En D795 hay información de fabricantes de baterías de carro, celular, carros eléctricos, de controles, doble a, triple a; agregas también; allí vas agregar otras empresas mas, pero no están en Excel, sino en Google Drive de jhonjairoosorioroman@gmail.com, son notas de GOOGLE KEEP como creo que no tienes acceso, entonces deja el pendiente allí. Para actualizar después; una vez hagas todo, la publicas enseguida. Quiero ver como queda.
+
+SEPTIMA: Busca que otra información utilil puede haber en ese Excel tal que la puedas agregar.
+

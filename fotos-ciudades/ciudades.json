@@ -105,9 +105,9 @@
     "ciudad": "Sincelejo",
     "tipo": "capital",
     "busqueda": "Sincelejo",
-    "estilo": "ciudad china mediana como Nanning: torres residenciales modernas, avenidas anchas y arboladas",
+    "estilo": "Gran metrópoli de la sabana con torres mucho más altas y variadas, inspiradas en Shenzhen y Nanning. Combinar fachadas de vidrio azul verdoso, piedra clara y detalles de bronce, una torre de silueta curva, avenidas arboladas y metro. Conservar el centro histórico y la catedral",
     "poblacion_atlas": 4030325,
-    "foto": null
+    "foto": "originales/sincelejo.jpg"
   },
   {
     "id": "valencia",
@@ -517,7 +517,7 @@
     "busqueda": "Mompox",
     "estilo": "centro colonial patrimonio intacto, desarrollo moderno discreto alrededor",
     "poblacion_atlas": 586872,
-    "foto": null
+    "foto": "originales/mompox.jpg"
   },
   {
     "id": "el-carmen-de-bolivar",
@@ -587,7 +587,7 @@
     "busqueda": "Ocaña Norte de Santander",
     "estilo": "ciudad media andina moderna",
     "poblacion_atlas": 559305,
-    "foto": null
+    "foto": "originales/ocana.jpg"
   },
   {
     "id": "la-dorada",
@@ -767,7 +767,7 @@
     "busqueda": "David Chiriquí",
     "estilo": "ciudad moderna con torres y el volcán Barú",
     "poblacion_atlas": 717191,
-    "foto": null
+    "foto": "originales/david.jpg"
   },
   {
     "id": "santiago-de-veraguas",
@@ -777,7 +777,7 @@
     "busqueda": "Santiago de Veraguas",
     "estilo": "ciudad media moderna",
     "poblacion_atlas": 727186,
-    "foto": null
+    "foto": "originales/santiago-de-veraguas.jpg"
   },
   {
     "id": "changuinola",
@@ -825,9 +825,9 @@
     "ciudad": "Santiago de Tolú",
     "tipo": "ciudad",
     "busqueda": "Tolú Sucre",
-    "estilo": "Cancún: torres frente al golfo de Morrosquillo",
+    "estilo": "Vista desde la playa de Palo Blanco con el golfo de Morrosquillo a la derecha. Frente al mar, casas y hoteles antiguos de uno a tres pisos, balcones de madera, aleros y palmeras. Los edificios modernos y altos van solo al fondo, varias calles tierra adentro",
     "poblacion_atlas": 584275,
-    "foto": null
+    "foto": "originales/santiago-de-tolu.jpg"
   },
   {
     "id": "san-carlos",
@@ -837,7 +837,7 @@
     "busqueda": "San Carlos Cojedes",
     "estilo": "ciudad llanera moderna",
     "poblacion_atlas": 735000,
-    "foto": null
+    "foto": "originales/san-carlos.jpg"
   },
   {
     "id": "ciudad-bolivar",
@@ -877,7 +877,7 @@
     "busqueda": "Guanare",
     "estilo": "ciudad llanera moderna",
     "poblacion_atlas": 899324,
-    "foto": null
+    "foto": "originales/guanare.jpg"
   },
   {
     "id": "acarigua-araure",
@@ -887,7 +887,7 @@
     "busqueda": "Acarigua",
     "estilo": "ciudad agroindustrial moderna",
     "poblacion_atlas": 689723,
-    "foto": null
+    "foto": "originales/acarigua-araure.jpg"
   },
   {
     "id": "maturin",
@@ -907,7 +907,7 @@
     "busqueda": "El Tigre Anzoátegui",
     "estilo": "ciudad petrolera moderna",
     "poblacion_atlas": 1171002,
-    "foto": null
+    "foto": "originales/el-tigre.jpg"
   },
   {
     "id": "calabozo",
@@ -917,7 +917,7 @@
     "busqueda": "Calabozo",
     "estilo": "ciudad llanera moderna",
     "poblacion_atlas": 759700,
-    "foto": null
+    "foto": "originales/calabozo.jpg"
   },
   {
     "id": "ibarra",
@@ -927,7 +927,7 @@
     "busqueda": "Ibarra Ecuador",
     "estilo": "ciudad blanca conservada + torres modernas, laguna de Yahuarcocha",
     "poblacion_atlas": 543525,
-    "foto": null
+    "foto": "originales/ibarra.jpg"
   },
   {
     "id": "manta",
@@ -947,7 +947,7 @@
     "busqueda": "Portoviejo",
     "estilo": "ciudad moderna junto al río",
     "poblacion_atlas": 836680,
-    "foto": null
+    "foto": "originales/portoviejo.jpg"
   },
   {
     "id": "san-fernando-de-apure",
@@ -957,7 +957,7 @@
     "busqueda": "San Fernando de Apure",
     "estilo": "ciudad llanera moderna junto al río Apure",
     "poblacion_atlas": 922802,
-    "foto": null
+    "foto": "originales/san-fernando-de-apure.jpg"
   },
   {
     "id": "guasdualito",
@@ -967,7 +967,7 @@
     "busqueda": "Guasdualito",
     "estilo": "ciudad llanera moderna",
     "poblacion_atlas": 704138,
-    "foto": null
+    "foto": "originales/guasdualito.jpg"
   },
   {
     "id": "barinas",
@@ -977,7 +977,7 @@
     "busqueda": "Barinas Venezuela",
     "estilo": "Dallas: ciudad petrolera llanera moderna",
     "poblacion_atlas": 878162,
-    "foto": null
+    "foto": "originales/barinas.jpg"
   },
   {
     "id": "el-vigia",
@@ -1007,7 +1007,7 @@
     "busqueda": "Lethem",
     "estilo": "ciudad fronteriza moderna en la sabana",
     "poblacion_atlas": 690042,
-    "foto": null
+    "foto": "originales/lethem.jpg"
   },
   {
     "id": "bluefields",
@@ -1017,7 +1017,7 @@
     "busqueda": "Bluefields",
     "estilo": "ciudad caribeña moderna",
     "poblacion_atlas": 532900,
-    "foto": null
+    "foto": "originales/bluefields.jpg"
   },
   {
     "id": "puerto-limon",
@@ -1027,7 +1027,7 @@
     "busqueda": "Puerto Limón",
     "estilo": "Busan caribeño: puerto y torres",
     "poblacion_atlas": 520000,
-    "foto": null
+    "foto": "originales/puerto-limon.jpg"
   },
   {
     "id": "riobamba",

@@ -36,7 +36,10 @@ for x in c:
         if x['id']=='coro': hit=[k for k in keys if 'Santa Ana de Coro' in k]
         if x['id']=='san-jose-de-cucuta': hit=[k for k in keys if k=='Cúcuta' or n(k).startswith('cucuta ')]
         if x['id']=='san-juan-de-pasto': hit=[k for k in keys if k=='Pasto']
-        hit=hit[:1]
+        if x['id']=='santiago-de-veraguas': hit=['Santiago']
+        if x['id']=='puerto-limon': hit=['LIMON']
+        if x['id']=='acarigua-araure': hit=['Acarigua - Páez','Araure - Araure']
+        hit=hit[:2] if x['id']=='acarigua-araure' else hit[:1]
     if x.get('_sec') or (x.get('_extra') and not x.get('_princ')): hit=[]
     by.setdefault(x['departamento'],[]).append((x,hit,W,H))
 miss=[]
