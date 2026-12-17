@@ -317,11 +317,17 @@
   "licencia": "CC BY-SA 3.0",
   "autor": ""
  },
- "changuinola": {
-  "titulo": "File:Bocas del Toro Panama.jpg",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Bocas_del_Toro_Panama.jpg",
+ "bocas-del-toro": {
+  "titulo": "Bocas_del_Toro_Panama_3.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bocas_del_Toro_Panama_3.jpg",
   "licencia": "CC BY 3.0",
-  "autor": "Dronepicr"
+  "autor": "Dronepicr",
+  "referencia_arquitectura": {
+   "titulo": "Forest_City_Johor_1.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Forest_City_Johor_1.jpg",
+   "licencia": "CC0",
+   "autor": "Slleong"
+  }
  },
  "punto-fijo": {
   "titulo": "File:Carirubana vista desde un cerro cercano al final de Punto Fijo.jpg",
@@ -652,5 +658,11 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Bluefields_waterfront_homes.JPG",
   "licencia": "Public domain",
   "autor": "Danbob wind"
+ },
+ "san-juan-del-cesar": {
+  "titulo": "San Juan del Cesar, vista de la plaza",
+  "pagina": "https://guialugaresturisticos.com/turismo-colombia/la-guajira/san-juan-del-cesar/",
+  "licencia": "© Guía Lugares Turísticos (uso referencial)",
+  "autor": "No indicado"
  }
 }

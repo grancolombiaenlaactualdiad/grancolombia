@@ -54,10 +54,13 @@ for slug,L in by.items():
             autor=cr['autor'] if cr.get('autor') and cr['autor'] not in ('No indicado','Desconocido') else 'autor no indicado'
             credit=f" Generada con IA a partir de una foto de {html.escape(autor)} (<a href=\"{cr['pagina']}\" rel=\"nofollow\">{html.escape(fuente)}</a>, {html.escape(cr['licencia'])})."
         else: credit=" Imagen generada con IA."
+        descripcion=html.escape(x.get('descripcion', 'Así se vería hoy si la Gran Colombia existiera.'))
+        if x['id']=='santiago-de-tolu':
+            credit=' Recreación con IA a partir de referencias de la autora.'
         figs.append(
           f'<figure class="foto-ciudad" data-munis="{html.escape(json.dumps(hit,ensure_ascii=False))}" data-mini="../assets/img/ciudades/{x["id"]}-m.jpg">'
           f'<img src="../assets/img/ciudades/{x["id"]}.jpg" width="{W}" height="{H}" loading="lazy" alt="{html.escape(nm)} en la Gran Colombia: recreación de cómo se vería hoy">'
-          f'<figcaption><b>{html.escape(nm)}</b> · {"capital" if x["tipo"]=="capital" else "ciudad"} · {format(x["poblacion_atlas"],",").replace(",",".")} habitantes en el atlas. Así se vería hoy si la Gran Colombia existiera.<span class="credito">{credit}</span></figcaption></figure>')
+          f'<figcaption><b>{html.escape(nm)}</b> · {"capital" if x["tipo"]=="capital" else "ciudad"} · {format(x["poblacion_atlas"],",").replace(",",".")} habitantes en el atlas. {descripcion}<span class="credito">{credit}</span></figcaption></figure>')
         if not hit and not x.get('_extra') and not x.get('_sec') and os.path.exists(f"assets/js/muni/{slug}.js"): miss.append(x['id'])
     block='<!-- fotos-ciudades -->\n  <div class="fotos-dep">\n    <p class="rotulo">Sus ciudades hoy</p>\n    '+'\n    '.join(figs)+'\n  </div>\n  <!-- /fotos-ciudades -->'
     p=f'departamentos/{slug}.html'; t=open(p,encoding='utf8').read()

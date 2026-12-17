@@ -505,7 +505,7 @@
     "ciudad": "Magangué",
     "tipo": "ciudad",
     "busqueda": "Magangué",
-    "estilo": "LAS VEGAS DE LA NUEVA COLOMBIA: la vía principal convertida en el Strip de Las Vegas, casinos y hoteles gigantes iluminados, estilo Macao (Cotai)",
+    "estilo": "Hoteles y casinos de gran escala a ambos lados del bulevar, como en Las Vegas y Cotai, Macao. El tranvía va por el centro. Una glorieta con fuente distribuye el tráfico hacia la avenida del malecón, paralela al río Magdalena",
     "poblacion_atlas": 1783195,
     "foto": "originales/magangue.jpg"
   },
@@ -780,14 +780,15 @@
     "foto": "originales/santiago-de-veraguas.jpg"
   },
   {
-    "id": "changuinola",
+    "id": "bocas-del-toro",
     "departamento": "panama",
-    "ciudad": "Changuinola / Bocas del Toro",
+    "ciudad": "Bocas del Toro",
     "tipo": "ciudad",
     "busqueda": "Bocas del Toro",
-    "estilo": "Maldivas/Sanya: ciudad isleña turística",
-    "poblacion_atlas": 191704,
-    "foto": "originales/changuinola.jpg"
+    "estilo": "Vista aérea real del canal entre Isla Colón y Carenero. Mantener la escala de las costas, las casas caribeñas y los muelles. Grandes conjuntos de torres residenciales de 40 a 60 pisos inspiradas en Forest City, Johor, con balcones ajardinados, fachadas claras y vidrio. Ciudad sin carros, con tranvía sobre césped, marinas y transporte en lancha",
+    "poblacion_atlas": 731940,
+    "foto": "originales/bocas-del-toro.jpg",
+    "descripcion": "Bocas del Toro es una ciudad insular sin carros. El tranvía circula sobre césped entre las torres de terrazas verdes. Desde las marinas, las lanchas conectan los barrios del archipiélago."
   },
   {
     "id": "punto-fijo",
@@ -825,9 +826,10 @@
     "ciudad": "Santiago de Tolú",
     "tipo": "ciudad",
     "busqueda": "Tolú Sucre",
-    "estilo": "Vista desde la playa de Palo Blanco con el golfo de Morrosquillo a la derecha. Frente al mar, casas y hoteles antiguos de uno a tres pisos, balcones de madera, aleros y palmeras. Los edificios modernos y altos van solo al fondo, varias calles tierra adentro",
+    "estilo": "Vista aérea del golfo de Morrosquillo inspirada en la Corniche de Alejandría. Playa, malecón peatonal con palmeras y avenida costera de doble calzada con tráfico actual. Frente urbano continuo de unos cinco pisos con balcones y fachadas de los años treinta. Torres modernas solo al fondo, lejos del mar",
     "poblacion_atlas": 584275,
-    "foto": "originales/santiago-de-tolu.jpg"
+    "foto": "originales/santiago-de-tolu.jpg",
+    "descripcion": "El malecón de Santiago de Tolú sigue la curva del golfo de Morrosquillo. Una avenida arbolada separa la playa de los hoteles y apartamentos de cinco pisos de estilo años treinta. Las torres modernas se levantan varias calles tierra adentro."
   },
   {
     "id": "san-carlos",
@@ -1081,5 +1083,15 @@
     "estilo": "Playa muy ancha en el golfo de Morrosquillo, torres altas y un conjunto inspirado en Marina Bay Sands",
     "poblacion_atlas": 137804,
     "foto": null
+  },
+  {
+    "id": "san-juan-del-cesar",
+    "departamento": "la-guajira",
+    "ciudad": "San Juan del Cesar",
+    "tipo": "ciudad",
+    "busqueda": "San Juan del Cesar, La Guajira",
+    "estilo": "Vista aérea sobre la plaza y la iglesia de San Juan Bautista. Conservar las fachadas históricas, los caminos radiales y los árboles. Agrupar las torres modernas detrás del centro, con el valle del río Cesar y las montañas al fondo",
+    "poblacion_atlas": 544709,
+    "foto": "originales/san-juan-del-cesar.jpg"
   }
 ]

@@ -1166,12 +1166,12 @@ Realismo (lo más importante):
 - Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
 - Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
 - Una torre emblemática de diseño original (no copia de una torre famosa) en el centro financiero, pero que NO sobresalga demasiado: apenas un poco más alta que las demás. Las otras torres del centro también deben ser altas, formando un skyline parejo y denso, como Shenzhen o Manhattan.
-- Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Magangué.
+- En ambas vistas de Magangué, reemplaza la iglesia junto al bulevar por un complejo hotelero. Conserva la ciénaga y el río. La avenida debe enlazar con el malecón antes de la orilla.
 
 Qué añadir:
 - Más edificios altos y modernos, más densidad, avenidas más anchas, alguna autopista o viaducto, metro elevado o en superficie donde tenga sentido, y un estadio moderno si cabe en la vista.
 - Escala: ciudad grande: varios rascacielos de 100–200 m y muchas torres residenciales modernas.
-- Estilo de referencia: LAS VEGAS DE LA NUEVA COLOMBIA: la vía principal convertida en el Strip de Las Vegas, casinos y hoteles gigantes iluminados, estilo Macao (Cotai).
+- Estilo de referencia: Hoteles y casinos de gran escala a ambos lados del bulevar, como en Las Vegas y Cotai, Macao. El tranvía va por el centro. Una glorieta con fuente distribuye el tráfico hacia la avenida del malecón, paralela al río Magdalena.
 - Alta resolución, sin texto, sin marcas de agua.
 
 Especial de Magangué (la Las Vegas de la nueva Colombia):
@@ -1801,27 +1801,15 @@ Qué añadir:
 - Alta resolución, sin texto, sin marcas de agua.
 ```
 
-## Changuinola / Bocas del Toro · `changuinola`
+## Bocas del Toro · `bocas-del-toro`
 
-Departamento: Panama · Ciudad no capital · Población en el atlas: 191.704
+Departamento: Panamá · Ciudad no capital · Población en el atlas: 731.940
 
 ```
-Edita esta foto real de Changuinola / Bocas del Toro para mostrar cómo se vería HOY si fuera una gran ciudad rica y desarrollada. El resultado tiene que parecer una FOTO REAL tomada hoy con una cámara, no un render, no ciencia ficción, no un videojuego.
+Crea una fotografía aérea horizontal realista de Bocas del Toro en la Gran Colombia actual. La foto original sirve de referencia local. Usa un nuevo encuadre de dron que muestre la ciudad y su entorno.
 
-Realismo (lo más importante):
-- Conserva la misma foto: mismo encuadre, ángulo, lente, hora del día, luz, clima, nubes y colores de la original. Si la foto es de día, sigue siendo de día.
-- Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
-- Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
-- Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
-- Una torre emblemática de diseño original (no copia de una torre famosa) en el centro financiero, pero que NO sobresalga demasiado: apenas un poco más alta que las demás. Las otras torres del centro también deben ser altas, formando un skyline parejo y denso, como Shenzhen o Manhattan.
-- Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Changuinola / Bocas del Toro.
-
-Qué añadir:
-- Más edificios altos y modernos, más densidad, avenidas más anchas, alguna autopista o viaducto, metro elevado o en superficie donde tenga sentido, y un estadio moderno si cabe en la vista.
-- Escala: ciudad media: torres modernas de 20–40 pisos, proporcionadas al tamaño de la ciudad.
-- Estilo de referencia: Maldivas/Sanya: ciudad isleña turística.
-- Alta resolución, sin texto, sin marcas de agua.
+Vista aérea real del canal entre Isla Colón y Carenero. Mantener la escala de las costas, las casas caribeñas y los muelles. Grandes conjuntos de torres residenciales de 40 a 60 pisos inspiradas en Forest City, Johor, con balcones ajardinados, fachadas claras y vidrio. Ciudad sin carros, con tranvía sobre césped, marinas y transporte en lancha. No añadir carreteras, estacionamientos de carros ni metro.
+Luz natural, materiales realistas y vegetación tropical. Sin neón, textos ni marcas de agua. Mínimo 1920 píxeles de ancho.
 ```
 
 ## Punto Fijo · `punto-fijo`
@@ -1898,21 +1886,10 @@ Qué añadir:
 Departamento: Sucre · Ciudad no capital · Población en el atlas: 584.275
 
 ```
-Edita esta foto real de Santiago de Tolú para mostrar cómo se vería HOY si fuera una gran ciudad rica y desarrollada. El resultado tiene que parecer una FOTO REAL tomada hoy con una cámara, no un render, no ciencia ficción, no un videojuego.
+Crea una fotografía aérea horizontal realista de Santiago de Tolú en la Gran Colombia actual. La foto original sirve de referencia local. Usa un nuevo encuadre de dron que muestre la ciudad y su entorno.
 
-Realismo (lo más importante):
-- Conserva la misma foto: mismo encuadre, ángulo, lente, hora del día, luz, clima, nubes y colores de la original. Si la foto es de día, sigue siendo de día.
-- Solo arquitectura que ya existe en el mundo real hoy: torres de oficinas y de vivienda como las de Shenzhen, Shanghái, Dubái, Ciudad de Panamá, Santiago de Chile o Nueva York. Formas de rascacielos reales; algunas curvas o irregulares, pero la mayoría rectas y creíbles.
-- Nada de luces de neón, brillos, contornos iluminados, cúpulas de vidrio, puentes flotantes, edificios con vegetación por todas partes ni formas de fantasía.
-- Colores naturales, sin saturación exagerada ni HDR. Edificios con texturas reales (vidrio que refleja el cielo, concreto, ventanas), algo de imperfección, tráfico normal en las calles.
-- Conserva los edificios reales que ya existen en la foto (torres actuales, barrios, casas, edificios antiguos) y agrega las torres nuevas alrededor y entre ellos. Las nuevas se concentran en zonas lógicas (centro financiero, avenidas principales) y bajan de altura hacia las afueras y los cerros.
-- Una torre emblemática de diseño original (no copia de una torre famosa) en el centro financiero, pero que NO sobresalga demasiado: apenas un poco más alta que las demás. Las otras torres del centro también deben ser altas, formando un skyline parejo y denso, como Shenzhen o Manhattan.
-- Mantén los cerros, ríos, costa, calles principales y monumentos reales (iglesias, plazas, centro histórico) en su lugar. Tiene que reconocerse que es Santiago de Tolú.
-
-Qué añadir:
-- Mantener el encuadre desde la orilla y la franja de arena despejada, sin viaductos ni metro.
-- Estilo de referencia: Vista desde la playa de Palo Blanco con el golfo de Morrosquillo a la derecha. Frente al mar, casas y hoteles antiguos de uno a tres pisos, balcones de madera, aleros y palmeras. Los edificios modernos y altos van solo al fondo, varias calles tierra adentro.
-- Alta resolución, sin texto, sin marcas de agua.
+Vista aérea del golfo de Morrosquillo inspirada en la Corniche de Alejandría. Playa, malecón peatonal con palmeras y avenida costera de doble calzada con tráfico actual. Frente urbano continuo de unos cinco pisos con balcones y fachadas de los años treinta. Torres modernas solo al fondo, lejos del mar. Mostrar una gran ciudad costera colombiana contemporánea con una curva amplia de la bahía. Sin metro.
+Luz natural, materiales realistas y vegetación tropical. Sin neón, textos ni marcas de agua. Mínimo 1920 píxeles de ancho.
 ```
 
 ## San Carlos · `san-carlos`
@@ -2419,4 +2396,12 @@ Qué añadir:
 - Escala: ciudad media: torres modernas de 20–40 pisos, proporcionadas al tamaño de la ciudad.
 - Estilo de referencia: ciudad andina moderna y verde.
 - Alta resolución, sin texto, sin marcas de agua.
+```
+
+## San Juan del Cesar · `san-juan-del-cesar`
+
+Departamento: La Guajira · Ciudad no capital · Población en el atlas: 544.709
+
+```
+Vista aérea sobre la plaza y la iglesia de San Juan Bautista. Conservar las fachadas históricas, los caminos radiales y los árboles. Agrupar las torres modernas detrás del centro, con el valle del río Cesar y las montañas al fondo. Usar la foto aérea de referencia como base y ampliar el encuadre. Luz diurna, vías continuas, arquitectura tropical de 18 a 32 pisos fuera del casco histórico, sin metro. Fotografía horizontal de al menos 1920 píxeles de ancho, sin rótulos.
 ```
