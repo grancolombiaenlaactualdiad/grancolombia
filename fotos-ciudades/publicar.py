@@ -60,6 +60,10 @@ for slug,L in by.items():
         descripcion=html.escape(x.get('descripcion', 'Así se vería hoy si la Gran Colombia existiera.'))
         if x['id']=='santiago-de-tolu':
             credit=' Recreación con IA a partir de referencias de la autora.'
+        if x['id']=='magangue':
+            credit=' Recreación con IA basada en una vista satelital aportada al proyecto.'
+        if x['id']=='magangue-aerea-2':
+            credit+=' Trazado basado en una vista satelital aportada al proyecto.'
         figs.append(
           f'<figure class="foto-ciudad" data-munis="{html.escape(json.dumps(hit,ensure_ascii=False))}" data-mini="../assets/img/ciudades/{x["id"]}-m.jpg">'
           f'<img src="../assets/img/ciudades/{x["id"]}.jpg" width="{W}" height="{H}" loading="lazy" alt="{html.escape(nm)} en la Gran Colombia: recreación de cómo se vería hoy">'
